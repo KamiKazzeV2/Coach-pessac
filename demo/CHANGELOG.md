@@ -1,5 +1,8 @@
 # Historique des versions — Démo
 
+## 0.18.0 — 2026-12-04
+- Fiches techniques détaillées pour les 12 exercices, onglets installation, mouvement, erreurs et texte agrandi.
+
 ## 0.17.0 — 2026-12-04
 - Trois actions distinctes : reporter, machine occupée, abandonner. Reprise des séries restantes et rappel échauffement après longue interruption.
 
