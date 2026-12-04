@@ -1,5 +1,9 @@
 # Historique des versions — Démo
 
+## 0.15.0 — 2026-12-04
+- Visionneuse plein écran des machines.
+- Harmonisation graphique globale sans changement de disposition des séances.
+
 ## 0.14.0 — 2026-12-04
 - Historique santé en liste chronologique par indicateur, modification et suppression individuelle.
 
