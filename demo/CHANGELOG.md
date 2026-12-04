@@ -1,5 +1,9 @@
 # Historique des versions — Démo
 
+## 0.12.0 — 2026-12-04
+- Accueil compact et mensurations sur lignes avec saisie à droite.
+- Cartes santé colorées avec pictogrammes.
+
 ## 0.11.1 — 2026-12-04
 - Saisie santé compacte, navigation et actions fixes.
 - Correction des attributs de boutons.
