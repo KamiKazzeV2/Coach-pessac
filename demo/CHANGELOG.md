@@ -1,5 +1,12 @@
 # Historique des versions — Démo
 
+## 0.11.1 — 2026-12-04
+- Saisie santé compacte, navigation et actions fixes.
+- Correction des attributs de boutons.
+
+## 0.11.0 — 2026-12-04
+- Pagination des historiques et photos, sélection des graphiques.
+
 ## 0.10.0 — 2026-12-04
 - Ajout des tours de taille, hanches/fesses, cuisse et mollet.
 - Repères de mesure et formulaire en trois étapes.
