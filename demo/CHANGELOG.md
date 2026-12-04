@@ -1,5 +1,8 @@
 # Historique des versions — Démo
 
+## 0.13.0 — 2026-12-04
+- Tableau de bord santé en cartes compactes, couleurs et formes adoucies.
+
 ## 0.12.0 — 2026-12-04
 - Accueil compact et mensurations sur lignes avec saisie à droite.
 - Cartes santé colorées avec pictogrammes.
