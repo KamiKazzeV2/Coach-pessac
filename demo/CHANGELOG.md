@@ -1,5 +1,8 @@
 # Historique des versions — Démo
 
+## 0.16.0 — 2026-12-04
+- Harmonisation des sous-pages, récupération, fin de séance, technique, réglages, alternatives, graphiques, photos et sauvegarde.
+
 ## 0.15.0 — 2026-12-04
 - Visionneuse plein écran des machines.
 - Harmonisation graphique globale sans changement de disposition des séances.
