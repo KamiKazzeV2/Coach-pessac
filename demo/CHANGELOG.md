@@ -1,5 +1,10 @@
 # Historique des versions — Démo
 
+## 0.10.0 — 2026-12-04
+- Ajout des tours de taille, hanches/fesses, cuisse et mollet.
+- Repères de mesure et formulaire en trois étapes.
+- Conservation du tour de ventre historique.
+
 ## 0.9.0 — 2026-12-04
 - Historique daté des mesures de santé, modification et suppression.
 - Courbes par indicateur et comparaison initiale/actuelle.
