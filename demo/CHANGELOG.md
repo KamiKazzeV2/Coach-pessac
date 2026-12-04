@@ -1,5 +1,9 @@
 # Historique des versions — Démo
 
+## 0.16.1 — 2026-12-04
+- Chronomètre centré et format MM:SS.
+- Report et passage des exercices après des séries déjà réalisées, reprise des séries restantes.
+
 ## 0.16.0 — 2026-12-04
 - Harmonisation des sous-pages, récupération, fin de séance, technique, réglages, alternatives, graphiques, photos et sauvegarde.
 
