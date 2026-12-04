@@ -1,3 +1,6 @@
+## 0.19.1 — 2026-12-05
+- Jour de la semaine et horaires de début et fin dans l’historique.
+
 # Historique des versions — Démo
 
 ## 0.19.0 — 2026-12-05
