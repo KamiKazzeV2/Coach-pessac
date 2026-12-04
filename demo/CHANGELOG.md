@@ -1,5 +1,8 @@
 # Historique des versions — Démo
 
+## 0.14.0 — 2026-12-04
+- Historique santé en liste chronologique par indicateur, modification et suppression individuelle.
+
 ## 0.13.0 — 2026-12-04
 - Tableau de bord santé en cartes compactes, couleurs et formes adoucies.
 
