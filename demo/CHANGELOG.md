@@ -1,5 +1,8 @@
 # Historique des versions — Démo
 
+## 0.17.0 — 2026-12-04
+- Trois actions distinctes : reporter, machine occupée, abandonner. Reprise des séries restantes et rappel échauffement après longue interruption.
+
 ## 0.16.1 — 2026-12-04
 - Chronomètre centré et format MM:SS.
 - Report et passage des exercices après des séries déjà réalisées, reprise des séries restantes.
