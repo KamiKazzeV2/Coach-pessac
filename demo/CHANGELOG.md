@@ -1,5 +1,8 @@
 # Historique des versions — Démo
 
+## 0.19.0 — 2026-12-05
+- Historique des séances en liste, détail par exercice et séries validées.
+
 ## 0.18.0 — 2026-12-04
 - Fiches techniques détaillées pour les 12 exercices, onglets installation, mouvement, erreurs et texte agrandi.
 
