@@ -1,3 +1,6 @@
+## 0.34.0
+- Refonte Studio : accueil inédit, progression hebdomadaire, commandes +/- et identité orange.
+
 ## 0.33.3
 - Onglet Séance accessible sans entraînement actif : aperçu, durée et démarrage.
 
