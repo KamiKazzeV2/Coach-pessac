@@ -1,3 +1,6 @@
+## 0.29.1
+- Vue programme compacte sur mobile.
+
 ## 0.29.0
 - Objectifs liés au programme, fréquence ajustable, page programme et aperçu des séances.
 
