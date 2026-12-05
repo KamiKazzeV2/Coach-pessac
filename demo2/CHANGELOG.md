@@ -1,3 +1,7 @@
+## 0.39.1
+- Confirmation initiale de l’état avant reprise mémorisée dans chaque profil après acceptation explicite. Plus de confirmation répétitive à chaque séance ; modification possible dans Objectifs. Annulation sans changement, suspension médicale et contrôles de récupération conservés.
+- Tests : 5 assertions sur la confirmation (première acceptation, répétition, suspension, état déjà renseigné, annulation) ; 77 assertions et 142 848 configurations du banc existant exécutées sans régression. Test iPhone non exécuté.
+
 ## 0.39.0
 - Bilan quotidien facultatif du sommeil, de la qualité du sommeil, du stress, de l’énergie et des courbatures ; modulation conservatrice de la prescription ; suspension en présence de symptômes inhabituels, sans diagnostic.
 - Date d’épreuve facultative : charge de salle allégée à l’approche et après l’épreuve, pas de séance prescrite le jour de l’épreuve. Il ne s’agit pas d’un plan technique ou d’une garantie de préparation à une compétition.
