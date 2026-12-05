@@ -1,3 +1,6 @@
+## 0.30.0
+- Salles indépendantes des profils, choix à l’inscription, substitutions futures selon inventaire local.
+
 ## 0.29.1
 - Vue programme compacte sur mobile.
 
