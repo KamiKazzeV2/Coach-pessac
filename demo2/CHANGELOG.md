@@ -1,3 +1,6 @@
+## 0.35.1
+- Mode sombre permanent, contraste modéré adapté à la salle.
+
 ## 0.35.0
 - Stride : navigation et écrans principaux reconstruits, parcours guidé, console basse.
 
