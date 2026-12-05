@@ -1,3 +1,6 @@
+## 0.22.0
+- Sélecteur visuel de profils locaux et avatars personnalisés.
+
 ## 0.21.0
 - Accueil compact, séance au premier plan, réglages profil et salle dans un menu dédié.
 
