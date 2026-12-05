@@ -1,3 +1,6 @@
+## 0.35.11
+- Journal compact regroupé par programme et date, sections dépliables.
+
 ## 0.35.10
 - Journal : nom et numéro du programme, numéro de séance dans le cycle.
 
