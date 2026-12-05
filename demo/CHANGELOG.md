@@ -1,3 +1,6 @@
+## 0.31.0
+- Catalogue Supabase partagé, file de synchronisation locale.
+
 ## 0.30.0
 - Salles indépendantes des profils, choix à l’inscription, substitutions futures selon inventaire local.
 
