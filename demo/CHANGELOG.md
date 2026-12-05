@@ -1,3 +1,6 @@
+## 0.27.0
+- Chronos persistants, reprise après arrière-plan, repos réels et cardio 7/12 minutes.
+
 ## 0.26.0
 - Méthodes Full Body, ciblé, haut/bas, PPL et endurance; séances alternées, trois exercices supplémentaires.
 
