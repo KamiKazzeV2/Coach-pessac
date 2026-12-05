@@ -1,3 +1,6 @@
+## 0.35.9
+- Indices personnels par catégorie, détail accessible depuis les statistiques.
+
 ## 0.35.8
 - Protection globale contre le zoom double tap, champs à 16px minimum.
 
