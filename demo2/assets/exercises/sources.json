@@ -106,5 +106,33 @@
   "sledpush": {
     "file": "assets/exercises/sledpush.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Sled_Push"
+  },
+  "dbrow": {
+    "file": "assets/exercises/dbrow.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/One-Arm_Dumbbell_Row"
+  },
+  "dbshoulder": {
+    "file": "assets/exercises/dbshoulder.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Dumbbell_Shoulder_Press"
+  },
+  "barbench": {
+    "file": "assets/exercises/barbench.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Barbell_Bench_Press_-_Medium_Grip"
+  },
+  "mobilityShoulder": {
+    "file": "assets/exercises/mobilityShoulder.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Arm_Circles"
+  },
+  "mobilityHip": {
+    "file": "assets/exercises/mobilityHip.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Hip_Circles"
+  },
+  "mobilityAnkle": {
+    "file": "assets/exercises/mobilityAnkle.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Ankle_Circles"
+  },
+  "strideAgility": {
+    "file": "assets/exercises/strideAgility.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Carioca_Quick_Step"
   }
 }
