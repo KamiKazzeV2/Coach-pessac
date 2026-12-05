@@ -1,3 +1,6 @@
+## 0.35.8
+- Protection globale contre le zoom double tap, champs à 16px minimum.
+
 ## 0.35.7
 - Navigation ancrée en bas du viewport ; contenu défilant indépendant.
 
