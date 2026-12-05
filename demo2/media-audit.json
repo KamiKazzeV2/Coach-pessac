@@ -1,0 +1,2475 @@
+{
+  "version": "draft-0.42.0-media",
+  "base": "6fede0429c3803da17b6013da9694f028ff2824c",
+  "stats": {
+    "total": 94,
+    "home": 26,
+    "machine": 38,
+    "productPhotos": 7,
+    "photoCandidates": 63,
+    "anyPhoto": 65,
+    "videoCandidates": 8,
+    "homeMissingVideo": 18,
+    "ready": 0
+  },
+  "policy": "No generated imagery, generic diagrams or unverified links in release. Candidate imagery from vendor catalogs is for review only; reuse permission must be resolved. Free Exercise DB advertises Unlicense, but original photo provenance/rights are not independently confirmed. YouTube metadata checked; no claim of playback or junior suitability. Release blocked until all media validated, no exercise removal or algorithm changes.",
+  "items": [
+    {
+      "id": "bike",
+      "name": "Vélo assis",
+      "group": "Cardio",
+      "instruction": "Selle à hauteur permettant une légère flexion du genou en bas. Pédale doucement.",
+      "type": "machine",
+      "home": false,
+      "machine": {
+        "url": "https://www.gymcompany.de/media/catalog/product/cache/551743ac2071e63a916eec6b5b3bc25e/i/n/integrityseries-recumbent-dx-titanium-standardview_1000x1000.jpg",
+        "source": "https://www.gymcompany.de/life-fitness-club-series-lifecycle-liegeergometer.html",
+        "name": "Life Fitness vélo semi-allongé",
+        "status": "image inspectée; accessibilité navigateur et droits de réutilisation à confirmer"
+      },
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Recumbent Bike",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Recumbent_Bike",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Recumbent_Bike/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Recumbent_Bike/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "press",
+      "name": "Chest Press",
+      "group": "Pectoraux",
+      "instruction": "Dos au dossier, poignées au milieu des pectoraux. Pousse lentement, expire, ne verrouille pas les coudes.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Chest Press",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Machine Bench Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Machine_Bench_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Bench_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Bench_Press/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "row",
+      "name": "Seated Row",
+      "group": "Dos et biceps",
+      "instruction": "Poitrine stable, tire vers les côtes sans balancer le buste.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Row",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Leverage Iso Row",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Leverage_Iso_Row",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Iso_Row/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Iso_Row/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "leg",
+      "name": "Leg Press",
+      "group": "Cuisses",
+      "instruction": "Pieds à plat sur la plateforme, genoux dans l’axe des pieds. Amplitude confortable, sans verrouiller les genoux.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Arc Leg Press",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Leg Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Leg_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "curl",
+      "name": "Biceps Curl",
+      "group": "Biceps",
+      "instruction": "Coudes sur le support, fléchis lentement sans bouger les épaules.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Biceps Curl",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Machine Bicep Curl",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Machine_Bicep_Curl",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Bicep_Curl/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Bicep_Curl/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "dead",
+      "name": "Dead Bug",
+      "group": "Abdominaux",
+      "instruction": "Allongé sur le dos, genoux fléchis, tends bras et jambe opposés sans creuser le dos.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Dead Bug",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Dead_Bug",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=oYXKUM0zgYM",
+          "title": "Dead Bug · Casa Del Mouv’",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "lat",
+      "name": "Lat Pulldown",
+      "group": "Dos",
+      "instruction": "Cale les cuisses, tire la barre devant toi vers le haut de la poitrine.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Pulldown",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Full Range-Of-Motion Lat Pulldown",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Full_Range-Of-Motion_Lat_Pulldown",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Full_Range-Of-Motion_Lat_Pulldown/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Full_Range-Of-Motion_Lat_Pulldown/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "pec",
+      "name": "Pec Deck / Butterfly",
+      "group": "Pectoraux",
+      "instruction": "Assis, rapproche les bras devant la poitrine sans étirer excessivement les épaules.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Pectoral Fly/Rear Deltoid",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Butterfly",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Butterfly",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butterfly/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butterfly/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "ham",
+      "name": "Seated Leg Curl",
+      "group": "Arrière des cuisses",
+      "instruction": "Aligne le genou avec le pivot, fléchis les jambes lentement.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Seated Leg Curl",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Seated Leg Curl",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Seated_Leg_Curl",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Leg_Curl/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Leg_Curl/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "tri",
+      "name": "Triceps Pushdown",
+      "group": "Triceps",
+      "instruction": "Poulie haute et corde, coudes collés au corps, tends les bras vers le sol.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Triceps Pushdown - Rope Attachment",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Triceps_Pushdown_-_Rope_Attachment",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown_-_Rope_Attachment/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown_-_Rope_Attachment/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "pal",
+      "name": "Pallof Press",
+      "group": "Abdominaux",
+      "instruction": "Poulie à hauteur de poitrine, de profil, tends les bras sans tourner le buste.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Pallof Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Pallof_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pallof_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pallof_Press/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cardio",
+      "name": "Vélo ou elliptique",
+      "group": "Cardio",
+      "instruction": "Effort modéré, tu dois pouvoir parler.",
+      "type": "bloc/choix",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "hip",
+      "name": "Hip Thrust",
+      "group": "Fessiers",
+      "instruction": "Bassin stable, pousse par les pieds sans cambrer le dos.",
+      "type": "machine",
+      "home": false,
+      "machine": {
+        "url": "https://medicsport.dk/media/catalog/product/3/1/315-000566-life-fitness-insignia-series-glute-bridge-1.jpg",
+        "source": "https://medicsport.dk/life-fitness-insignia-series-glute-bridge",
+        "name": "Life Fitness Insignia Glute Bridge",
+        "status": "image inspectée; accessibilité navigateur et droits de réutilisation à confirmer"
+      },
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "abduct",
+      "name": "Hip Abduction",
+      "group": "Fessiers",
+      "instruction": "Écarte les genoux lentement, bassin stable.",
+      "type": "machine",
+      "home": false,
+      "machine": {
+        "url": "https://cdn.fitshop.co.uk/pictures/lifefitness/single_station_machines/SESS4180/insigniaseries-hip-abduction-titanium-l_1600.jpg",
+        "source": "https://www.fitshop.co.uk/life-fitness-insignia-series-hip-abduction-machine-sess4180",
+        "name": "Life Fitness Insignia Hip Abduction",
+        "status": "image inspectée; accessibilité navigateur et droits de réutilisation à confirmer"
+      },
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Thigh Abductor",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Thigh_Abductor",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Thigh_Abductor/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Thigh_Abductor/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "kick",
+      "name": "Glute Kickback",
+      "group": "Fessiers",
+      "instruction": "Étends la hanche sans creuser le dos.",
+      "type": "machine",
+      "home": false,
+      "machine": {
+        "url": "https://shop.lifefitness.com/cdn/shop/files/LFInsignia-Glute-charcoal-black_1200x1200.jpg?v=1759935423",
+        "source": "https://shop.lifefitness.com/products/insignia-series-glute",
+        "name": "Life Fitness Insignia Glute",
+        "status": "image inspectée; accessibilité navigateur et droits de réutilisation à confirmer"
+      },
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "shoulder",
+      "name": "Shoulder Press",
+      "group": "Épaules",
+      "instruction": "Dos soutenu, pousse sans cambrer ni verrouiller les coudes.",
+      "type": "machine",
+      "home": false,
+      "machine": {
+        "url": "https://shop.lifefitness.com/cdn/shop/files/LFInsignia-ShoulderPress-charcoal-black.jpg?v=1759863820&width=1000",
+        "source": "https://shop.lifefitness.com/products/insignia-series-shoulder-press",
+        "name": "Life Fitness Insignia Shoulder Press",
+        "status": "image inspectée; accessibilité navigateur et droits de réutilisation à confirmer"
+      },
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Leverage Shoulder Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Leverage_Shoulder_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Shoulder_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Shoulder_Press/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "rear",
+      "name": "Reverse Fly",
+      "group": "Arrière des épaules",
+      "instruction": "Poitrine stable, ouvre les bras sans hausser les épaules.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Pectoral Fly/Rear Deltoid (position inversée)",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Reverse Machine Flyes",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Reverse_Machine_Flyes",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Machine_Flyes/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Machine_Flyes/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "calf",
+      "name": "Calf Raise",
+      "group": "Mollets",
+      "instruction": "Monte sur la pointe des pieds lentement, avec appui stable.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Calf Raise — type debout ou presse à confirmer",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Standing Calf Raises",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Standing_Calf_Raises",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Calf_Raises/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Calf_Raises/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "incline",
+      "name": "Incline Chest Press",
+      "group": "Pectoraux",
+      "instruction": "Règle le siège pour placer les poignées au haut des pectoraux. Pousse en gardant le dos soutenu.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Hammer Strength MTS Iso-Lateral Incline Press",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Leverage Incline Chest Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Leverage_Incline_Chest_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Incline_Chest_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Incline_Chest_Press/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "decline",
+      "name": "Decline Chest Press",
+      "group": "Pectoraux",
+      "instruction": "Place les poignées sous la ligne des pectoraux. Pousse sans décoller le dos.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Hammer Strength MTS Iso-Lateral Decline Press",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Leverage Decline Chest Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Leverage_Decline_Chest_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Decline_Chest_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Decline_Chest_Press/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablefly",
+      "name": "Écartés à la poulie",
+      "group": "Pectoraux",
+      "instruction": "Place les poulies à hauteur confortable. Rapproche les mains devant le buste, coudes souples.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Cable Crossover",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Cable_Crossover",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crossover/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crossover/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "dbpress",
+      "name": "Développé haltères",
+      "group": "Pectoraux",
+      "instruction": "Installe-toi sur un banc stable avec des haltères légers. Pousse au-dessus de la poitrine sans rebond.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Dumbbell Bench Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Dumbbell_Bench_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "highrow",
+      "name": "High Row",
+      "group": "Dos",
+      "instruction": "Règle le siège et l’appui poitrine. Tire les coudes vers le bas et l’arrière.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Hammer Strength MTS Iso-Lateral High Row",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Leverage High Row",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Leverage_High_Row",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_High_Row/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_High_Row/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "lowrow",
+      "name": "Low Row",
+      "group": "Dos",
+      "instruction": "Assieds-toi avec les pieds stables. Tire vers la taille sans balancer le buste.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Technogym Pure Strength Low Row",
+        "source": "https://www.technogym.com/fr-FR/category/pure-strength/"
+      },
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "pullover",
+      "name": "Pullover machine",
+      "group": "Dos",
+      "instruction": "Aligne les épaules avec le pivot. Ramène les bras vers le buste sans cambrer.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Technogym Pure Strength Pullover",
+        "source": "https://www.technogym.com/fr-FR/category/pure-strength/"
+      },
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "assistpull",
+      "name": "Tractions assistées",
+      "group": "Dos",
+      "instruction": "Choisis une assistance suffisante. Tire sans élan, contrôle la descente.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Assist Dip Chin — tractions",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "straightpull",
+      "name": "Tirage bras tendus",
+      "group": "Dos",
+      "instruction": "Poulie haute, pieds stables. Ramène les bras vers les cuisses, coudes souples.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Straight-Arm Pulldown",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Straight-Arm_Pulldown",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Straight-Arm_Pulldown/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Straight-Arm_Pulldown/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "lateral",
+      "name": "Élévations latérales machine",
+      "group": "Épaules",
+      "instruction": "Aligne les épaules avec les pivots. Monte les bras sans hausser les épaules.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Lateral Raise",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "dblateral",
+      "name": "Élévations latérales haltères",
+      "group": "Épaules",
+      "instruction": "Debout stable, haltères légers. Élève les bras sur les côtés sans élan.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Side Lateral Raise",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Side_Lateral_Raise",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "facepull",
+      "name": "Face Pull",
+      "group": "Épaules",
+      "instruction": "Place la corde à hauteur du visage. Tire vers le visage en contrôlant les épaules.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Face Pull",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Face_Pull",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Face_Pull/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Face_Pull/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "preacher",
+      "name": "Curl pupitre",
+      "group": "Biceps",
+      "instruction": "Place les bras sur le pupitre. Fléchis les coudes sans décoller les bras.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Preacher Curl",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Preacher_Curl",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Preacher_Curl/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Preacher_Curl/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "hammercurl",
+      "name": "Curl marteau",
+      "group": "Biceps",
+      "instruction": "Tiens les haltères paumes face à face. Fléchis les coudes sans balancer le corps.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Hammer Curls",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Hammer_Curls",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablecurl",
+      "name": "Curl poulie basse",
+      "group": "Biceps",
+      "instruction": "Place la poulie en bas. Fléchis les coudes près du corps.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Standing One-Arm Cable Curl",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Standing_One-Arm_Cable_Curl",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_One-Arm_Cable_Curl/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_One-Arm_Cable_Curl/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "triext",
+      "name": "Extension triceps machine",
+      "group": "Triceps",
+      "instruction": "Aligne les coudes avec le pivot. Étends les bras lentement.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Triceps Extension",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Machine Triceps Extension",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Machine_Triceps_Extension",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Triceps_Extension/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Triceps_Extension/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "overheadtri",
+      "name": "Extension triceps poulie haute",
+      "group": "Triceps",
+      "instruction": "Choisis une position stable, corde derrière la tête. Étends les coudes sans cambrer.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Triceps Overhead Extension with Rope",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Triceps_Overhead_Extension_with_Rope",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Overhead_Extension_with_Rope/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Overhead_Extension_with_Rope/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "assistdip",
+      "name": "Dips assistés",
+      "group": "Triceps",
+      "instruction": "Choisis une assistance élevée. Descends dans une amplitude confortable puis pousse.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Assist Dip Chin — dips",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "legext",
+      "name": "Leg Extension",
+      "group": "Cuisses",
+      "instruction": "Aligne les genoux avec le pivot. Étends les jambes dans une amplitude indolore.",
+      "type": "machine",
+      "home": false,
+      "machine": {
+        "url": "https://cdn-live.powerhouse-fitness.co.uk/pictures/lifefitness/leg_extension_machines/SESS4192/insigniaseries-leg-extension-titanium-l_1600.jpg",
+        "source": "https://www.powerhouse-fitness.co.uk/life-fitness-insignia-series-leg-extension-machine-sess4192",
+        "name": "Life Fitness Insignia Leg Extension",
+        "status": "image inspectée; accessibilité navigateur et droits de réutilisation à confirmer"
+      },
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Leg Extensions",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Leg_Extensions",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "hack",
+      "name": "Hack Squat",
+      "group": "Cuisses",
+      "instruction": "Place les pieds à plat et règle les sécurités. Fléchis puis pousse en gardant les genoux dans l’axe.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Technogym Pure Strength Hack Squat",
+        "source": "https://www.technogym.com/fr-FR/category/pure-strength/"
+      },
+      "movementPhoto": {
+        "name": "Hack Squat",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Hack_Squat",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hack_Squat/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hack_Squat/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "belt",
+      "name": "Belt Squat",
+      "group": "Cuisses",
+      "instruction": "Ajuste la ceinture et les sécurités. Descends de façon contrôlée puis redresse-toi.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Technogym Pure Strength Belt Squat",
+        "source": "https://www.technogym.com/fr-FR/category/pure-strength/"
+      },
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "adduct",
+      "name": "Hip Adduction",
+      "group": "Cuisses",
+      "instruction": "Assieds-toi, coussins à l’intérieur des cuisses. Rapproche les jambes lentement.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Hip Adduction",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Thigh Adductor",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Thigh_Adductor",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Thigh_Adductor/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Thigh_Adductor/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "lyingham",
+      "name": "Leg Curl allongé",
+      "group": "Arrière des cuisses",
+      "instruction": "Aligne les genoux avec le pivot. Fléchis les jambes sans soulever le bassin.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Leg Curl",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Lying Leg Curls",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Lying_Leg_Curls",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "standingham",
+      "name": "Leg Curl debout",
+      "group": "Arrière des cuisses",
+      "instruction": "Stabilise le bassin et règle le rouleau. Fléchis une jambe lentement.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Technogym Pure Strength Standing Leg Curl",
+        "source": "https://www.technogym.com/fr-FR/category/pure-strength/"
+      },
+      "movementPhoto": {
+        "name": "Standing Leg Curl",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Standing_Leg_Curl",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Leg_Curl/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Leg_Curl/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "glutebridge",
+      "name": "Pont fessier",
+      "group": "Fessiers",
+      "instruction": "Allonge-toi, pieds au sol. Soulève le bassin sans cambrer.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Butt Lift (Bridge)",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Butt_Lift_Bridge",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=2ICbrXLD80A",
+          "title": "Pont fessier (Glute Bridge)",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=m7qQiAUcWaE",
+          "title": "Pont fessier · conseils kiné",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablekick",
+      "name": "Kickback poulie",
+      "group": "Fessiers",
+      "instruction": "Fixe la sangle à la cheville et prends appui. Étends la hanche sans tourner le bassin.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "One-Legged Cable Kickback",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "One-Legged_Cable_Kickback",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Legged_Cable_Kickback/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Legged_Cable_Kickback/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "seatedcalf",
+      "name": "Mollets assis",
+      "group": "Mollets",
+      "instruction": "Place l’avant des pieds sur le support. Monte les talons puis redescends lentement.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Technogym Pure Strength Seated Calf",
+        "source": "https://www.technogym.com/fr-FR/category/pure-strength/"
+      },
+      "movementPhoto": {
+        "name": "Seated Calf Raise",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Seated_Calf_Raise",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Calf_Raise/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Calf_Raise/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "crunch",
+      "name": "Abdominal Crunch machine",
+      "group": "Abdominaux",
+      "instruction": "Règle le siège et le support. Rapproche les côtes du bassin sans tirer la nuque.",
+      "type": "machine",
+      "home": false,
+      "machine": {
+        "url": "https://cdn.fitshop.co.uk/pictures/lifefitness/single_station_machines/SESS4183/insigniaseries-abdominal-titanium-l_1_1600.jpg",
+        "source": "https://www.fitshop.co.uk/life-fitness-insignia-series-abdominal-machine-sess4183",
+        "name": "Life Fitness Insignia Abdominal",
+        "status": "image inspectée; accessibilité navigateur et droits de réutilisation à confirmer"
+      },
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Ab Crunch Machine",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Ab_Crunch_Machine",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ab_Crunch_Machine/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ab_Crunch_Machine/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "plank",
+      "name": "Gainage ventral",
+      "group": "Abdominaux",
+      "instruction": "Place les avant-bras au sol. Maintiens le corps aligné en respirant.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Plank",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Plank",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=c38s_jwkDAA&t=99s",
+          "title": "Gainage ventral débutant · Alexandre Auffret",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "bird",
+      "name": "Bird Dog",
+      "group": "Abdominaux",
+      "instruction": "Place-toi à quatre pattes. Tends bras et jambe opposés sans tourner le bassin.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=B8rgddgiXEw",
+          "title": "Le Bird Dog · Kiné Sport Prévention",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "backext",
+      "name": "Extension lombaire",
+      "group": "Dos",
+      "instruction": "Règle le support sous les hanches. Redresse le buste jusqu’à l’alignement sans hyperextension.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": {
+        "name": "Insignia Series Back Extension — vérifier si banc ou machine assise",
+        "source": "https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series"
+      },
+      "movementPhoto": {
+        "name": "Hyperextensions (Back Extensions)",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Hyperextensions_Back_Extensions",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hyperextensions_Back_Extensions/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hyperextensions_Back_Extensions/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablepress",
+      "name": "Développé debout double poulie",
+      "group": "Pectoraux",
+      "instruction": "Place deux poignées à hauteur de poitrine. Pousse devant toi sans cambrer.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Standing Cable Chest Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Standing_Cable_Chest_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Cable_Chest_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Cable_Chest_Press/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cableflylow",
+      "name": "Écartés poulies basses",
+      "group": "Pectoraux",
+      "instruction": "Place les deux poignées en bas. Rapproche les mains vers le haut, coudes souples.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Low Cable Crossover",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Low_Cable_Crossover",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Low_Cable_Crossover/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Low_Cable_Crossover/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cableflyhigh",
+      "name": "Écartés poulies hautes",
+      "group": "Pectoraux",
+      "instruction": "Place les poignées en haut. Rapproche les mains vers le bas sans élan.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Cable Crossover",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Cable_Crossover",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crossover/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crossover/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablebarcurl",
+      "name": "Curl barre droite à la poulie",
+      "group": "Biceps",
+      "instruction": "Fixe la barre en bas. Fléchis les coudes sans balancer.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Standing Biceps Cable Curl",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Standing_Biceps_Cable_Curl",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Biceps_Cable_Curl/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Biceps_Cable_Curl/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cableezcurl",
+      "name": "Curl barre EZ à la poulie",
+      "group": "Biceps",
+      "instruction": "Fixe la barre EZ en bas. Garde les coudes près du corps.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablebartri",
+      "name": "Extension triceps barre droite",
+      "group": "Triceps",
+      "instruction": "Fixe la barre en haut. Étends les coudes sans bouger les épaules.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Triceps Pushdown",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Triceps_Pushdown",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cableone",
+      "name": "Tirage unilatéral poulie",
+      "group": "Dos",
+      "instruction": "Place une poignée à hauteur du buste. Tire le coude vers les côtes.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Shotgun Row",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Shotgun_Row",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shotgun_Row/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shotgun_Row/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablelat",
+      "name": "Élévation latérale poulie",
+      "group": "Épaules",
+      "instruction": "Place la poignée en bas. Lève le bras sans hausser l’épaule.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablecrunch",
+      "name": "Crunch à la poulie",
+      "group": "Abdominaux",
+      "instruction": "Place la corde en haut. Fléchis doucement le tronc sans tirer sur la nuque.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Rope Crunch",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Rope_Crunch",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rope_Crunch/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rope_Crunch/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "kbdead",
+      "name": "Soulevé de terre kettlebell",
+      "group": "Fessiers",
+      "instruction": "Place la kettlebell entre les pieds. Recule les hanches puis redresse-toi, dos neutre.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "kbgoblet",
+      "name": "Goblet squat",
+      "group": "Cuisses",
+      "instruction": "Tiens une kettlebell près du buste. Descends dans une amplitude confortable.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Goblet Squat",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Goblet_Squat",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "trxrow",
+      "name": "Tirage TRX",
+      "group": "Dos",
+      "instruction": "Vérifie l’ancrage et choisis une inclinaison facile. Tire la poitrine vers les poignées.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Suspended Row",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Suspended_Row",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Suspended_Row/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Suspended_Row/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "trxpress",
+      "name": "Pompes TRX",
+      "group": "Pectoraux",
+      "instruction": "Choisis une inclinaison facile. Fléchis les coudes en gardant le tronc stable.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Suspended Push-Up",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Suspended_Push-Up",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Suspended_Push-Up/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Suspended_Push-Up/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "stepup",
+      "name": "Montée sur box basse",
+      "group": "Cuisses",
+      "instruction": "Choisis une box basse et stable. Monte sans impulsion, redescends lentement.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "sledpush",
+      "name": "Poussée de traîneau",
+      "group": "Cuisses",
+      "instruction": "Charge légère, espace dégagé. Pousse sur une courte distance à allure contrôlée.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Sled Push",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Sled_Push",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sled_Push/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sled_Push/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "sandbaglift",
+      "name": "Soulevé de sandbag",
+      "group": "Fessiers",
+      "instruction": "Place le sac près des pieds. Redresse-toi en gardant le sac près du corps.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "dbrow",
+      "name": "Rowing haltère",
+      "group": "Dos",
+      "instruction": "Appuie une main sur un banc stable. Tire le coude vers la hanche.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "One-Arm Dumbbell Row",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "One-Arm_Dumbbell_Row",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "dbshoulder",
+      "name": "Développé épaules haltères",
+      "group": "Épaules",
+      "instruction": "Assieds-toi sur un banc stable. Pousse sans cambrer.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Seated Dumbbell Press",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Seated_Dumbbell_Press",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Dumbbell_Press/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Dumbbell_Press/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "barbench",
+      "name": "Développé couché barre",
+      "group": "Pectoraux",
+      "instruction": "Utilise des sécurités ou un partenaire. Descends la barre avec contrôle, sans rebond.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Barbell Bench Press - Medium Grip",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Barbell_Bench_Press_-_Medium_Grip",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "ergrow",
+      "name": "Rameur",
+      "group": "Cardio",
+      "instruction": "Règle les sangles, résistance modérée. Pousse avec les jambes puis tire les bras, retour inverse.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Rowing, Stationary",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Rowing_Stationary",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rowing_Stationary/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rowing_Stationary/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "ergski",
+      "name": "SkiErg",
+      "group": "Cardio",
+      "instruction": "Debout stable, résistance faible. Tire les poignées vers les cuisses avec une légère flexion des hanches.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "ergair",
+      "name": "Air Bike",
+      "group": "Cardio",
+      "instruction": "Règle la selle. Pédale et accompagne les poignées à allure modérée.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "walkmill",
+      "name": "Marche sur tapis",
+      "group": "Cardio",
+      "instruction": "Démarre lentement, utilise le clip de sécurité. Marche à allure confortable, sans te suspendre.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Walking, Treadmill",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Walking_Treadmill",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Walking_Treadmill/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Walking_Treadmill/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "ergellip",
+      "name": "Elliptique",
+      "group": "Cardio",
+      "instruction": "Monte à l’arrêt, résistance faible. Garde une cadence régulière.",
+      "type": "machine",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Elliptical Trainer",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Elliptical_Trainer",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elliptical_Trainer/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elliptical_Trainer/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "ergstairs",
+      "name": "Escalier",
+      "group": "Cardio",
+      "instruction": "Commence à vitesse basse. Monte marche par marche sans te suspendre.",
+      "type": "machine",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Stairmaster",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Stairmaster",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stairmaster/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stairmaster/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo de l’appareil exact, cadrage complet",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "ropewaves",
+      "name": "Ondulations battle ropes",
+      "group": "Cardio",
+      "instruction": "Pieds stables, corde détendue. Alterne les bras à faible intensité, sans à-coups.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Battling Ropes",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Battling_Ropes",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Battling_Ropes/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Battling_Ropes/1.jpg"
+        ],
+        "status": "correspondance catalogue; inspection visuelle requise"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "wallpress",
+      "name": "Développé wall ball sans lancer",
+      "group": "Épaules",
+      "instruction": "Tiens un ballon léger devant la poitrine. Pousse au-dessus de la tête sans cambrer.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "cablelatbar",
+      "name": "Tirage vertical à la poulie haute",
+      "group": "Dos",
+      "instruction": "Fixe la barre à une poulie haute. Tire devant la poitrine sans élan.",
+      "type": "mouvement matériel",
+      "home": false,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "mobilityShoulder",
+      "name": "Mobilité des épaules",
+      "group": "Mobilité",
+      "instruction": "Cercles lents des épaules et mouvements des bras sans douleur, amplitude confortable.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Shoulder Circles",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Shoulder_Circles",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Circles/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Circles/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=W8KOxZdaCYk&t=60s",
+          "title": "Mobilité et étirements · chapitre épaules",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "mobilityHip",
+      "name": "Mobilité des hanches",
+      "group": "Mobilité",
+      "instruction": "Debout avec appui, mouvements de hanche lents et contrôlés, sans forcer.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Standing Hip Circles",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Standing_Hip_Circles",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Circles/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Circles/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "mobilityAnkle",
+      "name": "Mobilité des chevilles",
+      "group": "Mobilité",
+      "instruction": "Assis, alternance de flexions et rotations douces des chevilles, sans douleur.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Ankle Circles",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Ankle_Circles",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_Circles/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_Circles/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=W8KOxZdaCYk&t=11s",
+          "title": "Mobilité et étirements · chapitre chevilles",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideWarm",
+      "name": "Échauffement doux",
+      "group": "Mobilité",
+      "instruction": "Marche sur place, fais de petits cercles de bras et mobilise doucement les chevilles. Respire normalement.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideCoord",
+      "name": "Coordination et rythme",
+      "group": "Cardio",
+      "instruction": "Alterne marche sur place et pas latéraux, puis ajoute des mouvements de bras. Garde une respiration confortable.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideBalance",
+      "name": "Équilibre",
+      "group": "Mobilité",
+      "instruction": "Près d’un support stable, tiens sur un pied quelques secondes puis change. Garde les yeux ouverts.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideCool",
+      "name": "Retour au calme",
+      "group": "Mobilité",
+      "instruction": "Marche lentement et respire. Mobilise doucement épaules et chevilles, sans forcer.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideDance",
+      "name": "Danse libre",
+      "group": "Cardio",
+      "instruction": "Bouge sur une musique que tu aimes, sans sauts obligatoires. Tu dois pouvoir parler.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideRope",
+      "name": "Corde à sauter · intervalles faciles",
+      "group": "Cardio",
+      "instruction": "Dans un espace dégagé, alterne quelques petits sauts et de la marche. Arrête si douleur ou fatigue.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Rope Jumping",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Rope_Jumping",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rope_Jumping/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rope_Jumping/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideSquat",
+      "name": "Squat sans charge",
+      "group": "Jambes",
+      "instruction": "Pieds stables, descends à une amplitude confortable, remonte sans à-coup.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": {
+        "name": "Bodyweight Squat",
+        "source": "https://github.com/yuhonas/free-exercise-db",
+        "recordId": "Bodyweight_Squat",
+        "images": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/1.jpg"
+        ],
+        "status": "première photo inspectée; cadrage et droits à confirmer"
+      },
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=c38s_jwkDAA&t=187s",
+          "title": "Squats débutant · Alexandre Auffret",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideHinge",
+      "name": "Charnière de hanches sans charge",
+      "group": "Jambes",
+      "instruction": "Pieds stables, pousse les hanches en arrière, dos neutre, reviens debout.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideMarch",
+      "name": "Marche sur place",
+      "group": "Cardio",
+      "instruction": "Marche à allure confortable, sans obligation de vitesse ni de sauts.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideBox",
+      "name": "Cardio boxe sans contact",
+      "group": "Cardio",
+      "instruction": "Garde les poings relâchés, enchaîne 30 secondes de directs dans le vide et pas latéraux, puis 30 secondes de récupération. Répète à ton rythme, sans frapper ni verrouiller les coudes.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideCircuit",
+      "name": "Circuit sportif au poids du corps",
+      "group": "Renforcement",
+      "instruction": "Alterne 30 secondes de squats sans charge, puis 30 secondes de récupération ; 30 secondes de pompes au mur puis récupération ; 30 secondes de pas de patineur sans saut puis récupération. Deux tours maximum, technique avant vitesse.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideAgility",
+      "name": "Défi agilité et déplacements",
+      "group": "Cardio",
+      "instruction": "Alterne 30 secondes de pas latéraux, petits pas avant-arrière et changements de direction contrôlés, puis 30 secondes de récupération. Espace dégagé, sans sprint.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideCorePlay",
+      "name": "Circuit gainage et équilibre",
+      "group": "Renforcement",
+      "instruction": "Sur tapis, alterne pont fessier, bird dog et appuis sur les mains et genoux. 20 secondes de mouvement contrôlé, 40 secondes de repos ou changement de position. Respire normalement.",
+      "type": "bloc/choix",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [],
+      "releaseApproved": false,
+      "requirements": [
+        "illustrations des mouvements composant le bloc ou choix de matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    },
+    {
+      "id": "strideWallPush",
+      "name": "Pompes au mur",
+      "group": "Pectoraux",
+      "instruction": "Mains à hauteur des épaules contre un mur solide, pieds stables, plie doucement les bras puis repousse.",
+      "type": "mouvement maison",
+      "home": true,
+      "machine": null,
+      "referenceMachine": null,
+      "movementPhoto": null,
+      "youtube": [
+        {
+          "url": "https://www.youtube.com/watch?v=50Yr6Mm78u0&t=22s",
+          "title": "Pompes au mur · Decathlon",
+          "status": "titre et description vérifiés; visionnage intégral et contrôle âge requis",
+          "juniorApproved": false
+        }
+      ],
+      "releaseApproved": false,
+      "requirements": [
+        "photo réelle de la technique et du matériel",
+        "vidéo correspondant à la consigne; validation adaptée à l’âge",
+        "droits et accessibilité confirmés",
+        "contrôle visuel mobile"
+      ]
+    }
+  ]
+}
