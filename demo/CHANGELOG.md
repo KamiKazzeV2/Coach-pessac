@@ -1,3 +1,6 @@
+## 0.33.4
+- Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation.
+
 ## 0.33.3
 - Onglet Séance accessible sans entraînement actif : aperçu, durée et démarrage.
 
