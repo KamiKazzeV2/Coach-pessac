@@ -1,3 +1,6 @@
+## 0.35.13
+- Accueil : carte programme plus graphique et compacte.
+
 ## 0.35.12
 - Accueil : accès au programme explicite, semaine et prochaine séance.
 
