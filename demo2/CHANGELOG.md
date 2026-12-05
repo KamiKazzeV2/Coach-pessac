@@ -1,3 +1,6 @@
+## 0.35.7
+- Navigation ancrée en bas du viewport ; contenu défilant indépendant.
+
 ## 0.35.6
 - Onglet technique actif mis en évidence.
 
