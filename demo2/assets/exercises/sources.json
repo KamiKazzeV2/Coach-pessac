@@ -218,5 +218,33 @@
   "hack": {
     "file": "assets/exercises/hack.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Hack_Squat"
+  },
+  "adduct": {
+    "file": "assets/exercises/adduct.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Thigh_Adductor"
+  },
+  "glutebridge": {
+    "file": "assets/exercises/glutebridge.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Butt_Lift_Bridge"
+  },
+  "cablekick": {
+    "file": "assets/exercises/cablekick.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/One-Legged_Cable_Kickback"
+  },
+  "crunch": {
+    "file": "assets/exercises/crunch.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Ab_Crunch_Machine"
+  },
+  "plank": {
+    "file": "assets/exercises/plank.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Plank"
+  },
+  "kbgoblet": {
+    "file": "assets/exercises/kbgoblet.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Goblet_Squat"
+  },
+  "ergellip": {
+    "file": "assets/exercises/ergellip.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Elliptical_Trainer"
   }
 }
