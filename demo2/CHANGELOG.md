@@ -1,3 +1,6 @@
+## 0.35.6
+- Onglet technique actif mis en évidence.
+
 ## 0.35.5
 - Santé : Mes graphiques remplace Mes courbes.
 
