@@ -1,3 +1,6 @@
+## 0.36.0
+- Thèmes par profil, personnages manga Émeraude et Améthyste, progression rectangulaire et animation après séance complète.
+
 ## 0.35.13
 - Accueil : carte programme plus graphique et compacte.
 
