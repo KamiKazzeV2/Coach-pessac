@@ -78,5 +78,33 @@
   "cablebarcurl": {
     "file": "assets/exercises/cablebarcurl.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Biceps_Cable_Curl"
+  },
+  "cablebartri": {
+    "file": "assets/exercises/cablebartri.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Triceps_Pushdown"
+  },
+  "cableone": {
+    "file": "assets/exercises/cableone.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Seated_One-arm_Cable_Pulley_Rows"
+  },
+  "cablelat": {
+    "file": "assets/exercises/cablelat.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Low-Pulley_Deltoid_Raise"
+  },
+  "cablecrunch": {
+    "file": "assets/exercises/cablecrunch.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Rope_Crunch"
+  },
+  "trxrow": {
+    "file": "assets/exercises/trxrow.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Suspended_Row"
+  },
+  "trxpress": {
+    "file": "assets/exercises/trxpress.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Suspended_Push-Up"
+  },
+  "sledpush": {
+    "file": "assets/exercises/sledpush.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Sled_Push"
   }
 }
