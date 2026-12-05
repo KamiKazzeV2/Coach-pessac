@@ -190,5 +190,33 @@
   "rear": {
     "file": "assets/exercises/rear.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Reverse_Machine_Flyes"
+  },
+  "calf": {
+    "file": "assets/exercises/calf.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Calf_Raises"
+  },
+  "dblateral": {
+    "file": "assets/exercises/dblateral.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Side_Lateral_Raise"
+  },
+  "facepull": {
+    "file": "assets/exercises/facepull.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Face_Pull"
+  },
+  "hammercurl": {
+    "file": "assets/exercises/hammercurl.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Hammer_Curls"
+  },
+  "triext": {
+    "file": "assets/exercises/triext.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Machine_Triceps_Extension"
+  },
+  "legext": {
+    "file": "assets/exercises/legext.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Leg_Extensions"
+  },
+  "hack": {
+    "file": "assets/exercises/hack.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Hack_Squat"
   }
 }
