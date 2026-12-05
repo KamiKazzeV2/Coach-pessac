@@ -1,3 +1,6 @@
+## 0.35.5
+- Santé : Mes graphiques remplace Mes courbes.
+
 ## 0.35.4
 - Menu configuration dédié, sauvegarde indépendante de Santé.
 
