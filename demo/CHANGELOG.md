@@ -1,3 +1,6 @@
+## 0.28.0
+- 31 exercices supplémentaires, statistiques musculaires, interprétation locale par règles, bilan de cycle.
+
 ## 0.27.0
 - Chronos persistants, reprise après arrière-plan, repos réels et cardio 7/12 minutes.
 
