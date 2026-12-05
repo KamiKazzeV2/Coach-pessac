@@ -1,3 +1,6 @@
+## 0.25.0
+- Recommandation automatique de cycle, justification et réglage des disponibilités.
+
 ## 0.24.0
 - Cycles de programmes, progression, bilan structuré et adaptation du volume expérimentale.
 
