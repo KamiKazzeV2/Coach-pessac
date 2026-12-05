@@ -1,3 +1,6 @@
+## 0.23.3
+- Accueil et bienvenue compacts, défilement de secours sur très petits écrans.
+
 ## 0.23.2
 - Écran de bienvenue sportif, création volontaire du premier profil et accès aux autres profils existants.
 
