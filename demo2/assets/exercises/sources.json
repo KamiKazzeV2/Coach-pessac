@@ -316,5 +316,47 @@
     "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/belt-squat",
     "type": "illustration",
     "review": "pending"
+  },
+  "bird": {
+    "file": "assets/exercises/bird.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/bird-dog",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "kbdead": {
+    "file": "assets/exercises/kbdead.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/kettlebell-deadlift",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "ergski": {
+    "file": "assets/exercises/ergski.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/ski-machine",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "ergair": {
+    "file": "assets/exercises/ergair.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/air-bike",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "strideHinge": {
+    "file": "assets/exercises/strideHinge.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/bodyweight-good-mornings",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "strideMarch": {
+    "file": "assets/exercises/strideMarch.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/marching-in-place",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "strideBox": {
+    "file": "assets/exercises/strideBox.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/shadow-boxing",
+    "type": "illustration",
+    "review": "pending"
   }
 }
