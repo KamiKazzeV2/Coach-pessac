@@ -1,0 +1,26 @@
+{
+  "incline": {
+    "file": "assets/exercises/incline.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Leverage_Incline_Chest_Press"
+  },
+  "decline": {
+    "file": "assets/exercises/decline.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Leverage_Decline_Chest_Press"
+  },
+  "dbpress": {
+    "file": "assets/exercises/dbpress.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Dumbbell_Bench_Press"
+  },
+  "highrow": {
+    "file": "assets/exercises/highrow.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Leverage_High_Row"
+  },
+  "straightpull": {
+    "file": "assets/exercises/straightpull.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Straight-Arm_Pulldown"
+  },
+  "preacher": {
+    "file": "assets/exercises/preacher.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Machine_Preacher_Curls"
+  }
+}
