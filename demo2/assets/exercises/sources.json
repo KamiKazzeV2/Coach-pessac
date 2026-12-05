@@ -274,5 +274,47 @@
   "strideCoord": {
     "file": "assets/exercises/strideCoord.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Carioca_Quick_Step"
+  },
+  "abduct": {
+    "file": "assets/exercises/abduct.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/hip-abduction-machine",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "kick": {
+    "file": "assets/exercises/kick.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/machine-glute-kickback",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "pullover": {
+    "file": "assets/exercises/pullover.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/machine-pullover",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "assistpull": {
+    "file": "assets/exercises/assistpull.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/assisted-pull-up",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "lateral": {
+    "file": "assets/exercises/lateral.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/machine-lateral-raise",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "assistdip": {
+    "file": "assets/exercises/assistdip.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/assisted-dip-machine",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "belt": {
+    "file": "assets/exercises/belt.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/belt-squat",
+    "type": "illustration",
+    "review": "pending"
   }
 }
