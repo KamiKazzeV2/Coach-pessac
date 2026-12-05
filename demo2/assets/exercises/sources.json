@@ -134,5 +134,33 @@
   "strideAgility": {
     "file": "assets/exercises/strideAgility.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Carioca_Quick_Step"
+  },
+  "press": {
+    "file": "assets/exercises/press.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Machine_Bench_Press"
+  },
+  "row": {
+    "file": "assets/exercises/row.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Leverage_Iso_Row"
+  },
+  "leg": {
+    "file": "assets/exercises/leg.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Leg_Press"
+  },
+  "curl": {
+    "file": "assets/exercises/curl.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Machine_Bicep_Curl"
+  },
+  "dead": {
+    "file": "assets/exercises/dead.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Dead_Bug"
+  },
+  "lat": {
+    "file": "assets/exercises/lat.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Wide-Grip_Lat_Pulldown"
+  },
+  "pec": {
+    "file": "assets/exercises/pec.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Butterfly"
   }
 }
