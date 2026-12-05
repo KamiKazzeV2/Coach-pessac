@@ -123,6 +123,24 @@ for(const focus of ['glutes','upper','balanced','strength','endurance','sport','
  }else{adaptiveBlocked++;if(r.plan.length)throw Error('blocked adaptive plan not empty')}
 }
 
+
+const upper={...p,focus:'upper',secondary:[],frequency:3,completed:0};
+const recentUpper={programId:'p',gym:'test',start:now-600000,end:now-1000,partial:true,shortened:true,feedback:{difficulty:'normal',fatigue:'medium',stopReason:'time'},logs:['press','row','shoulder','lat','pec','curl','tri','pal'].map(k=>({k,reps:8,kg:5,feel:'normal',date:now-1000}))};
+h.set({...base,history:[recentUpper],readiness:[makeReady({sleep:5,stress:'high'})]});
+let adapted=h.coachPrescription(60,upper,now);
+ok(adapted.valid&&adapted.plan.some(k=>Object.keys(h.muscleCredits(k)).length),'poor optional readiness does not block all recently used muscles');
+ok(adapted.plan.filter(k=>Object.keys(h.muscleCredits(k)).length).every(k=>adapted.details[k].sets===1),'poor readiness preserves reduced dose');
+h.set({...base,history:[{...recentUpper,feedback:{difficulty:'extreme',fatigue:'high'}}]});
+let blocked=h.coachPrescription(60,upper,now);
+ok(!blocked.valid&&blocked.reason==='recovery'&&blocked.alternative?.supplemental===true,'real fatigue produces explicit recovery alternative');
+ok(blocked.alternative.plan.length===1&&blocked.alternative.kind==='recovery','alternative is recovery, not disguised strength session');
+h.set({...base,coachScreen:'review',history:[recentUpper]});
+blocked=h.coachPrescription(60,upper,now);ok(!blocked.valid&&!blocked.alternative,'medical restriction never bypassed');
+h.set({...base,readiness:[makeReady({symptoms:'yes'})]});
+blocked=h.coachPrescription(60,upper,now);ok(!blocked.valid&&!blocked.alternative,'symptoms never bypassed');
+h.set({...base,coachRestrictions:['upper','core']});
+blocked=h.coachPrescription(60,upper,now);ok(!blocked.valid&&blocked.reason==='equipment'&&!blocked.alternative,'incompatible restrictions explicit');
+
 const conditions=[{},{history:[strengthLog('hip',5),strengthLog('press',12),strengthLog('row',80),strengthLog('leg',100)]},{movementRestrictions:['overhead'],painExcluded:['hip'],absent:['eq_treadmill','row','leg']},{externalSports:[x]}];
 let cases=0,accepted=0,rejected=0;
 const goals=['upper','balanced','glutes','sport','fat','muscle','strength','endurance','chest','back','arms','shoulders','core','legs','mobility','maintenance'];
