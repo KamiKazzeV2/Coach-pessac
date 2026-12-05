@@ -1,3 +1,6 @@
+## 0.33.6
+- Journal : nom et numéro du programme, numéro de séance dans le cycle.
+
 ## 0.33.5
 - Indices personnels par catégorie, détail accessible depuis les statistiques.
 
