@@ -1,3 +1,6 @@
+## 0.35.4
+- Menu configuration dédié, sauvegarde indépendante de Santé.
+
 ## 0.35.3
 - Navigation directe vers statistiques et santé ; sauvegarde dans le menu principal.
 
