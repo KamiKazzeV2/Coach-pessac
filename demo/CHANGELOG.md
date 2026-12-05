@@ -1,3 +1,6 @@
+## 0.33.0
+- Objectifs guidés après création du profil, programme automatique avant accueil.
+
 ## 0.32.1
 - Exercices cardio et fonctionnels supplémentaires, chronomètres et rotation du matériel.
 
