@@ -1,3 +1,6 @@
+## 0.23.2
+- Écran de bienvenue sportif, création volontaire du premier profil et accès aux autres profils existants.
+
 ## 0.23.1
 - Création explicite du premier profil, retrait automatique du profil technique vide, conservation des données existantes.
 
