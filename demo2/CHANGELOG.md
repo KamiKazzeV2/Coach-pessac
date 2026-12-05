@@ -1,3 +1,7 @@
+## 0.39.2
+- Journal : distinction entre exercices terminés (vert), partiels (orange), non réalisés/annulés (rouge) et anciennes données non vérifiables (gris). Affichage de la durée réelle et prévue, des séries réellement validées et prescrites, des motifs, des substitutions et des exercices retirés ou non atteints. Conservation des durées de cardio interrompues et du plan initial. Les anciennes séances sont interprétées à partir des données disponibles, sans inventer les motifs manquants.
+- Tests : 13 assertions ciblées reproductibles via `node demo2/tests/journal-regression.cjs` ; banc du coach : 77 assertions et 142 848 configurations, sans régression sur le premier correctif. Aucun essai visuel Safari/iPhone effectué.
+
 ## 0.39.1
 - Confirmation initiale de l’état avant reprise mémorisée dans chaque profil après acceptation explicite. Plus de confirmation répétitive à chaque séance ; modification possible dans Objectifs. Annulation sans changement, suspension médicale et contrôles de récupération conservés.
 - Tests : 5 assertions sur la confirmation (première acceptation, répétition, suspension, état déjà renseigné, annulation) ; 77 assertions et 142 848 configurations du banc existant exécutées sans régression. Test iPhone non exécuté.
