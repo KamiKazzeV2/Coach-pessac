@@ -1,3 +1,7 @@
+## 0.37.1
+- Audit du coach : volume indirect estimé, récupération 48 h, progression prudente, restrictions manuelles, exclusion des mouvements douloureux, refus des séances vides, chronomètre et validation des séances partielles, prévention du double comptage, aperçu des prescriptions, cardio orienté course/vélo, corrections de synchronisation.
+- Contrôles sur code enregistré : 107 520 cas synthétiques (73 020 acceptés, 34 500 refusés), 21 assertions ciblées, 12 assertions de cycle de séance simulé, syntaxe JavaScript. Pas de validation clinique ni de test Safari iPhone.
+
 ## 0.37.0
 - Moteur de coaching fondé sur les objectifs pondérés, répartition hebdomadaire, doses par exercice, budget de durée, volume glissant, récupération et équivalences biomécaniques. Analyse locale multi-objectifs. 21 504 cas synthétiques contrôlés (catalogue complet, historique vide).
 - Références : ACSM 2026 doi:10.1249/MSS.0000000000003897 ; split/full body doi:10.1519/JSC.0000000000004774 ; IUSCA doi:10.47206/ijsc.v1i1.81 ; entraînement concurrent doi:10.1007/s40279-021-01587-7. Seuils conservateurs propres à STRIDE, non validés cliniquement.
