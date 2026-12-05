@@ -1,3 +1,6 @@
+## 0.33.2
+- Préférence facultative de fréquence dans les objectifs, recommandation distincte du coach.
+
 ## 0.33.1
 - Fréquence 1 à 7, répartition musculaire et récupération active.
 
