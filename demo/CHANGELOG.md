@@ -1,3 +1,7 @@
+## 0.20.3
+- Cases à cocher pour les objectifs complémentaires sur iOS.
+- 16 catégories d’objectifs.
+
 ## 0.20.1
 - Analyse expérimentale des objectifs avec WebLLM local et choix manuel de secours.
 - Inventaire par club avec statuts réversibles.
