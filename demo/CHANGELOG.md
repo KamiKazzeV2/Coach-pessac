@@ -1,3 +1,6 @@
+## 0.31.1
+- Arrêt anticipé, bilan et historique partiel sans validation fictive.
+
 ## 0.31.0
 - Catalogue Supabase partagé, file de synchronisation locale.
 
