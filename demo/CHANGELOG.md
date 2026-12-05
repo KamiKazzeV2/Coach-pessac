@@ -1,3 +1,6 @@
+## 0.31.3
+- Correction du zoom double tap sur l’accueil iOS.
+
 ## 0.31.2
 - Reprise des séances interrompues, conservation des séries et exclusion de la pause après archivage.
 
