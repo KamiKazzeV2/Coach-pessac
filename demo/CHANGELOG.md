@@ -1,3 +1,6 @@
+## 0.26.0
+- Méthodes Full Body, ciblé, haut/bas, PPL et endurance; séances alternées, trois exercices supplémentaires.
+
 ## 0.25.0
 - Recommandation automatique de cycle, justification et réglage des disponibilités.
 
