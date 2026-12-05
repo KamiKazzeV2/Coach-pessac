@@ -1,3 +1,6 @@
+## 0.33.3
+- Onglet Séance accessible sans entraînement actif : aperçu, durée et démarrage.
+
 ## 0.33.2
 - Préférence facultative de fréquence dans les objectifs, recommandation distincte du coach.
 
