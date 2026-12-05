@@ -1,3 +1,6 @@
+## 0.35.0
+- Stride : navigation et écrans principaux reconstruits, parcours guidé, console basse.
+
 ## 0.34.0
 - Refonte Studio : accueil inédit, progression hebdomadaire, commandes +/- et identité orange.
 
