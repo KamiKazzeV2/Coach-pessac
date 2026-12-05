@@ -1,3 +1,6 @@
+## 0.33.1
+- Fréquence 1 à 7, répartition musculaire et récupération active.
+
 ## 0.33.0
 - Objectifs guidés après création du profil, programme automatique avant accueil.
 
