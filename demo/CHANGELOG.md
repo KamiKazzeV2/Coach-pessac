@@ -1,3 +1,6 @@
+## 0.23.0
+- Verrouillage facultatif WebAuthn expérimental, suppression de profil. Données locales non chiffrées.
+
 ## 0.22.0
 - Sélecteur visuel de profils locaux et avatars personnalisés.
 
