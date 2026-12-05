@@ -1,3 +1,6 @@
+## 0.31.2
+- Reprise des séances interrompues, conservation des séries et exclusion de la pause après archivage.
+
 ## 0.31.1
 - Arrêt anticipé, bilan et historique partiel sans validation fictive.
 
