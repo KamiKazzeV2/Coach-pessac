@@ -1,3 +1,6 @@
+## 0.35.2
+- Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation.
+
 ## 0.35.1
 - Mode sombre permanent, contraste modéré adapté à la salle.
 
