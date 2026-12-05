@@ -1,3 +1,6 @@
+## 0.36.1
+- Répartition hebdomadaire selon les objectifs principaux et complémentaires, séances haut/bas ciblées et intitulés explicites.
+
 ## 0.36.0
 - Thèmes par profil, personnages manga Émeraude et Améthyste, progression rectangulaire et animation après séance complète.
 
