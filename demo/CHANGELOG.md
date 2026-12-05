@@ -1,3 +1,6 @@
+## 0.20.4
+- Menu déroulant natif pour ajouter les objectifs complémentaires un par un.
+
 ## 0.20.3
 - Cases à cocher pour les objectifs complémentaires sur iOS.
 - 16 catégories d’objectifs.
