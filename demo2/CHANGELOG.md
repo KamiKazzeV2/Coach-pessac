@@ -1,3 +1,6 @@
+## 0.40.1
+- Accueil : photo de profil affichée dans un bouton circulaire de taille fixe, centrée et recadrée sans déformation ; débordement masqué. Aucun changement de la photo enregistrée ni de l’écran de profils. Syntaxe et règles CSS vérifiées dans le code ; rendu Safari/iPhone à vérifier.
+
 ## 0.40.0
 - Accueil : lancement direct de la séance, sans questionnaire sommeil obligatoire ni confirmation des simples adaptations du coach. Le bilan sommeil/récupération reste accessible volontairement dans Santé ; les restrictions médicales et la confirmation initiale par profil restent actives.
 - Une mauvaise récupération autodéclarée réduit la dose sans exclure systématiquement tous les muscles récemment sollicités. Les alertes justifiées restent bloquantes. En cas de renforcement réellement indisponible, motif explicite et proposition de récupération douce si compatible ; cette activité est journalisée sans valider la séance du programme.
