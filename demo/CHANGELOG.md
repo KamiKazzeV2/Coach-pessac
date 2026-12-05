@@ -1,3 +1,6 @@
+## 0.29.0
+- Objectifs liés au programme, fréquence ajustable, page programme et aperçu des séances.
+
 ## 0.28.0
 - 31 exercices supplémentaires, statistiques musculaires, interprétation locale par règles, bilan de cycle.
 
