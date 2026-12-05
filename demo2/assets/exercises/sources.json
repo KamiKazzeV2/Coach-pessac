@@ -50,5 +50,33 @@
   "ergrow": {
     "file": "assets/exercises/ergrow.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Rowing_Stationary"
+  },
+  "walkmill": {
+    "file": "assets/exercises/walkmill.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Walking_Treadmill"
+  },
+  "ergstairs": {
+    "file": "assets/exercises/ergstairs.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Step_Mill"
+  },
+  "ropewaves": {
+    "file": "assets/exercises/ropewaves.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Battling_Ropes"
+  },
+  "cablepress": {
+    "file": "assets/exercises/cablepress.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Cable_Chest_Press"
+  },
+  "cableflylow": {
+    "file": "assets/exercises/cableflylow.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Low_Cable_Crossover"
+  },
+  "cableflyhigh": {
+    "file": "assets/exercises/cableflyhigh.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Cable_Crossover"
+  },
+  "cablebarcurl": {
+    "file": "assets/exercises/cablebarcurl.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Biceps_Cable_Curl"
   }
 }
