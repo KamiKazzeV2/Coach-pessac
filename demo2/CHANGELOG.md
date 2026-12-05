@@ -1,3 +1,8 @@
+## 0.42.5
+- Bibliothèque : 94/94 exercices statiques associés à des références visuelles (93 directes, cardio composite), contre 35/94 auparavant. Vignettes et panneaux complémentaires pour les circuits, crédit et licence lorsque renseignés.
+- Intégration dans la démo à la demande de l'utilisateur. Couverture statique et syntaxe contrôlées ; chargement réel, précision de tous les visuels, droits des sources externes et rendu Safari/iPhone encore à vérifier. Pas de modification des profils, des salles, du moteur ni de Supabase.
+- VERSION, version affichée et cache PWA harmonisés.
+
 ## 0.40.1
 - Accueil : photo de profil affichée dans un bouton circulaire de taille fixe, centrée et recadrée sans déformation ; débordement masqué. Aucun changement de la photo enregistrée ni de l’écran de profils. Syntaxe et règles CSS vérifiées dans le code ; rendu Safari/iPhone à vérifier.
 
