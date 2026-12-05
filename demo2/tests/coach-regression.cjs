@@ -11,7 +11,7 @@ const cat=script.slice(0,script.indexOf("function cardioChoice("));
 const engine=script.slice(script.indexOf("const trainingMethods="),script.indexOf("function exerciseDose("));
 const parser=script.slice(script.indexOf("function parseCoachGoals("),script.indexOf("function saveGoals("));
 const feedback=script.slice(script.indexOf("function interpretFeedback("),script.indexOf("function commitFeedback("));
-const harness=new Function(cat+"\nlet d={history:[],level:'regular'},gyms={test:{absent:[],present:[]}};function gymName(){return 'test'}function available(k){return (equipmentDeps[k]||[]).every(equipmentAvailable)&&!gyms.test.absent.includes(k)&&!(d.excluded||[]).includes(k)}\n"+engine+"\n"+parser+"\n"+feedback+"\nreturn {set(x,abs=[]){d=x;gyms.test.absent=abs},E,coachPrescription,cyclePhase,sportTemplate,sessionTemplate,sportType,weekKinds,parseCoachGoals,cardioProgress,coachScreenAllows,goalCap,muscleCredits,sessionKind,externalExposure,validExternalSport,safeAvailable,plannedSets,interpretFeedback,weeklyCounts,recentMuscles,localDay,dayNumber,eventContext,validReadiness,readinessState,mergeIntervals,parseHealthSleepXML,applyImportedSleep,performanceHistory,performanceTrend,progressionAdvice,cycleMetrics,localGoalSuggestions}");
+const harness=new Function(cat+"\nlet d={history:[],level:'regular'},gyms={test:{absent:[],present:[]}};function gymName(){return 'test'}function available(k){return (equipmentDeps[k]||[]).every(equipmentAvailable)&&!gyms.test.absent.includes(k)&&!(d.excluded||[]).includes(k)}\n"+engine+"\n"+parser+"\n"+feedback+"\nreturn {set(x,abs=[]){d=x;gyms.test.absent=abs},E,coachPrescription,cyclePhase,sportTemplate,sessionTemplate,sportType,weekKinds,parseCoachGoals,cardioProgress,coachScreenAllows,goalCap,muscleCredits,sessionKind,externalExposure,validExternalSport,safeAvailable,plannedSets,interpretFeedback,weeklyCounts,recentMuscles,hardFatigue,goalWeights,localDay,dayNumber,eventContext,validReadiness,readinessState,mergeIntervals,parseHealthSleepXML,applyImportedSleep,performanceHistory,performanceTrend,progressionAdvice,cycleMetrics,localGoalSuggestions}");
 const h=harness(),now=Date.UTC(2026,11,5,9),base={history:[],level:'regular'},p={focus:'sport',secondary:[],frequency:3,weeks:8,completed:0,id:'p',sports:'padel'};
 let checks=0;function ok(x,m){if(!x)throw Error(m);checks++}
 h.set(base);
@@ -107,6 +107,22 @@ ok(h.applyImportedSleep(imported,now)===0,'sleep import idempotent');
 h.set({...base,readiness:[makeReady({sleep:8})]});ok(h.applyImportedSleep(imported,now)===0,'manual sleep protected');
 let bad=false;try{h.parseHealthSleepXML('<evil/>',now)}catch(e){bad=true}ok(bad,'bad XML rejected');
 
+
+h.set({...base,history:[{...gymLog(1,30,10,'hard'),feedback:{fatigue:'high',difficulty:'hard'}},gymLog(0.5,30,12)]});
+ok(h.hardFatigue(now),'fatigue not erased by easier later session');
+h.set({...base,history:[strengthLog('hip',72),strengthLog('hip',73)]});ok(h.plannedSets(gl,'hip',now)===2,'distinct days for set progression');
+h.set(base);ok(h.goalWeights({...gl,secondary:['legs','legs']}).glutes===5,'overlap not counted twice');
+ok(h.goalWeights({...gl,focus:'upper',secondary:['arms','chest']}).biceps===5,'primary weight dominates');
+let adaptiveCases=0,adaptiveValid=0,adaptiveBlocked=0;
+for(const focus of ['glutes','upper','balanced','strength','endurance','sport','mobility','fat'])for(const frequency of [1,3,5])for(let slot=0;slot<frequency;slot++)for(const level of ['beginner','regular','advanced'])for(const mins of [15,30,60,120])for(const offset of [null,0,3,10,-2,20])for(const readiness of [[],[makeReady({sleep:5})],[makeReady({sleep:5,stress:'high'})],[makeReady({symptoms:'yes'})]])for(const condition of [{},{movementRestrictions:['knee'],absent:['bike','walkmill']},{externalSports:[x],history:[strengthLog('hip',5)]}]){
+ const plan={focus,secondary:focus==='sport'?[]:['endurance'],frequency,weeks:8,completed:3*frequency+slot,id:'p',sports:'padel',sportFrequency:2,eventDate:offset===null?'':eventDay(offset)};
+ h.set({history:[],level,readiness,...condition},condition.absent||[]);
+ const r=h.coachPrescription(mins,plan,now);adaptiveCases++;
+ if((offset===0||readiness[0]?.symptoms==='yes')&&r.valid)throw Error('safety block missed');
+ if(r.valid){adaptiveValid++;if(!r.plan.length||new Set(r.plan).size!==r.plan.length||r.plan.some(k=>!h.E[k]||!h.safeAvailable(k)||r.details[k].sets<1)||Object.values(r.details).reduce((a,b)=>a+b.minutes,0)>mins)throw Error('adaptive plan invalid '+JSON.stringify({plan,condition,r}));
+ }else{adaptiveBlocked++;if(r.plan.length)throw Error('blocked adaptive plan not empty')}
+}
+
 const conditions=[{},{history:[strengthLog('hip',5),strengthLog('press',12),strengthLog('row',80),strengthLog('leg',100)]},{movementRestrictions:['overhead'],painExcluded:['hip'],absent:['eq_treadmill','row','leg']},{externalSports:[x]}];
 let cases=0,accepted=0,rejected=0;
 const goals=['upper','balanced','glutes','sport','fat','muscle','strength','endurance','chest','back','arms','shoulders','core','legs','mobility','maintenance'];
@@ -121,7 +137,7 @@ for(const focus of goals)for(const secondary of [[],['endurance'],['glutes','upp
  for(const [m,v] of Object.entries(sums))if(v>Math.max(0,h.goalCap(plan,m)-(counts[m]||0))+1e-8)throw Error('rolling cap');
  }else{rejected++;if(r.plan.length)throw Error('invalid with exercises')}
 }
-return {syntax:'OK',checks,cases,accepted,rejected};
+return {syntax:'OK',checks,cases,accepted,rejected,adaptiveCases,adaptiveValid,adaptiveBlocked};
 
 })(html);
 console.log(JSON.stringify(results,null,2));
