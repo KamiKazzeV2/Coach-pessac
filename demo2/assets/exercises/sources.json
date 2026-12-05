@@ -268,12 +268,16 @@
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Seated_Cable_Rows"
   },
   "stepup": {
-    "file": "assets/exercises/stepup.jpg",
-    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Step-up_with_Knee_Raise"
+    "file": "assets/exercises/stepup.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/blob/main/images/step-ups/end.webp",
+    "type": "illustration",
+    "review": "pending"
   },
   "strideCoord": {
-    "file": "assets/exercises/strideCoord.jpg",
-    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Carioca_Quick_Step"
+    "file": "assets/exercises/strideCoord.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/blob/main/images/step-jack/end.webp",
+    "type": "illustration",
+    "review": "pending"
   },
   "abduct": {
     "file": "assets/exercises/abduct.webp",
@@ -357,6 +361,18 @@
     "file": "assets/exercises/strideBox.webp",
     "source": "https://github.com/MarvinNazari/exercise-images/tree/main/images/shadow-boxing",
     "type": "illustration",
+    "review": "pending"
+  },
+  "strideWallPush": {
+    "file": "assets/exercises/strideWallPush.webp",
+    "source": "https://github.com/MarvinNazari/exercise-images/blob/main/images/wall-push-up/end.webp",
+    "type": "illustration",
+    "review": "pending"
+  },
+  "sandbaglift": {
+    "file": "assets/exercises/sandbaglift.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Sandbag_Load/1.jpg",
+    "type": "photo",
     "review": "pending"
   }
 }
