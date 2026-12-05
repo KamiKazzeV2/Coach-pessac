@@ -1,3 +1,6 @@
+## 0.32.0
+- 28 équipements et accessoires, 19 exercices supplémentaires, dépendances matériel/exercice.
+
 ## 0.31.3
 - Correction du zoom double tap sur l’accueil iOS.
 
