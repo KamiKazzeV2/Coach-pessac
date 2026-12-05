@@ -1,3 +1,6 @@
+## 0.23.1
+- Création explicite du premier profil, retrait automatique du profil technique vide, conservation des données existantes.
+
 ## 0.23.0
 - Verrouillage facultatif WebAuthn expérimental, suppression de profil. Données locales non chiffrées.
 
