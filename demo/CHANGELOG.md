@@ -1,3 +1,6 @@
+## 0.33.5
+- Indices personnels par catégorie, détail accessible depuis les statistiques.
+
 ## 0.33.4
 - Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation.
 
