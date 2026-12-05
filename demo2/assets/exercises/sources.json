@@ -246,5 +246,33 @@
   "ergellip": {
     "file": "assets/exercises/ergellip.jpg",
     "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Elliptical_Trainer"
+  },
+  "strideRope": {
+    "file": "assets/exercises/strideRope.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Rope_Jumping"
+  },
+  "strideSquat": {
+    "file": "assets/exercises/strideSquat.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Bodyweight_Squat"
+  },
+  "cablelatbar": {
+    "file": "assets/exercises/cablelatbar.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Close-Grip_Front_Lat_Pulldown"
+  },
+  "cablefly": {
+    "file": "assets/exercises/cablefly.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Cable_Crossover"
+  },
+  "lowrow": {
+    "file": "assets/exercises/lowrow.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Seated_Cable_Rows"
+  },
+  "stepup": {
+    "file": "assets/exercises/stepup.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Step-up_with_Knee_Raise"
+  },
+  "strideCoord": {
+    "file": "assets/exercises/strideCoord.jpg",
+    "source": "https://github.com/yuhonas/free-exercise-db/tree/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Carioca_Quick_Step"
   }
 }
