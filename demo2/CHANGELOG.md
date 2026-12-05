@@ -1,3 +1,6 @@
+## 0.35.3
+- Navigation directe vers statistiques et santé ; sauvegarde dans le menu principal.
+
 ## 0.35.2
 - Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation.
 
