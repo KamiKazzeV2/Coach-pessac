@@ -1,3 +1,6 @@
+## 0.24.0
+- Cycles de programmes, progression, bilan structuré et adaptation du volume expérimentale.
+
 ## 0.23.3
 - Accueil et bienvenue compacts, défilement de secours sur très petits écrans.
 
