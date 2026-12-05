@@ -1,3 +1,6 @@
+## 0.35.12
+- Accueil : accès au programme explicite, semaine et prochaine séance.
+
 ## 0.35.11
 - Journal compact regroupé par programme et date, sections dépliables.
 
