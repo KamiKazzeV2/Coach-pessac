@@ -1,3 +1,8 @@
+## 0.20.1
+- Analyse expérimentale des objectifs avec WebLLM local et choix manuel de secours.
+- Inventaire par club avec statuts réversibles.
+- Profils et programmation adaptative expérimentale.
+
 ## 0.19.1 — 2026-12-05
 - Jour de la semaine et horaires de début et fin dans l’historique.
 
