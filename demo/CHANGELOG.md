@@ -1,3 +1,6 @@
+## 0.32.1
+- Exercices cardio et fonctionnels supplémentaires, chronomètres et rotation du matériel.
+
 ## 0.32.0
 - 28 équipements et accessoires, 19 exercices supplémentaires, dépendances matériel/exercice.
 
