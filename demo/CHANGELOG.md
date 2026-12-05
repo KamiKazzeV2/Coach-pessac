@@ -1,3 +1,6 @@
+## 0.21.0
+- Accueil compact, séance au premier plan, réglages profil et salle dans un menu dédié.
+
 ## 0.20.4
 - Menu déroulant natif pour ajouter les objectifs complémentaires un par un.
 
