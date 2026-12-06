@@ -5,8 +5,8 @@
   "notes": "Cercles des bras V7, échauffement : rotation continue guidée par la projection d’un cercle d’épaule, appuis et torse stables. Un tour en 2,24 s.",
   "width": 416,
   "height": 416,
-  "frameCount": 28,
+  "frameCount": 32,
   "durationMs": 2240,
-  "sizeBytes": 64660,
-  "sha256": "7b4ca06e6c0671b9bd1b86082bd9ffb1126253fc6441271df81ba1584cb48775"
+  "sizeBytes": 75256,
+  "sha256": "e277442c9845fc04e92b6e05b69f8c26d919f125336b2ebc8bf77aaccd4d562e"
 }

@@ -2,11 +2,11 @@
   "id": "strideCool-2",
   "revision": 1,
   "avatar": "male-green",
-  "notes": "Mêmes cercles des bras V7 en retour au calme, cadence ralentie. Appuis et torse stables. Un tour en 3,08 s.",
+  "notes": "Mêmes cercles des bras V7 en retour au calme, cadence ralentie. Appuis et torse stables. Un tour en 3,20 s.",
   "width": 416,
   "height": 416,
-  "frameCount": 28,
-  "durationMs": 3080,
-  "sizeBytes": 64660,
-  "sha256": "d1c70c015be6623b2f8548e5384fff48cdbee2df8936a5dd193b87ebc2fa6ba5"
+  "frameCount": 32,
+  "durationMs": 3200,
+  "sizeBytes": 75256,
+  "sha256": "9c023568bfffc239445ec04d986b556ba750a2c739f49bfe9e25743fdcaa7ad2"
 }
