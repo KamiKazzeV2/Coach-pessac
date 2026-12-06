@@ -1,0 +1,13 @@
+{
+  "id": "strideCoord-1",
+  "revision": 1,
+  "avatar": "male-green",
+  "notes": "Même marche sur place pour la coordination V7, 100 pas/min. Vue de face, demi-foulées opposées par miroir, visage et emblème conservés. Une chaussure en appui minimum.",
+  "durationMs": 1200,
+  "frameDurationMs": 150,
+  "frameCount": 8,
+  "width": 416,
+  "height": 416,
+  "sizeBytes": 42908,
+  "sha256": "69ddb45a386738138adf5ae97007898ac734f806a39225e9db0916af91fed014"
+}

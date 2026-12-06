@@ -1,0 +1,13 @@
+{
+  "id": "strideMarch",
+  "revision": 1,
+  "avatar": "male-green",
+  "notes": "Marche sur place, cadence de référence 120 pas/min. Vue de face, demi-foulées opposées par miroir, visage et emblème conservés. Une chaussure en appui minimum.",
+  "durationMs": 1000,
+  "frameDurationMs": 125,
+  "frameCount": 8,
+  "width": 416,
+  "height": 416,
+  "sizeBytes": 42908,
+  "sha256": "ba88645fc989f9e55d96c3b36acb78781124744c75ab8409335ef0948f7bad17"
+}
