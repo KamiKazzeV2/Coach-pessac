@@ -65,6 +65,20 @@
       "hash": "3350901e8dfa62598690900a12a248bbf919f92fd875ad4ab5628fa4c34d611a",
       "href": "./assets/strideCorePlay-1-r1.json",
       "note": "Pont fessier du circuit gainage, rythme lent et amplitude modérée. À contrôler : stabilité des appuis et bassin sans cambrure."
+    },
+    {
+      "id": "strideWarm-3",
+      "revision": 1,
+      "hash": "e30a61c2c068829fd094897251bddd190cc9c8356cf4d74e63e7b9430d74b2c9",
+      "href": "./assets/strideWarm-3-r1.json",
+      "note": "Cercles de cheville debout. À contrôler : pied d’appui stable et mouvement concentré sur la cheville levée."
+    },
+    {
+      "id": "strideCorePlay-2",
+      "revision": 1,
+      "hash": "e0c902d93e62ffd2afd4492a132363dfb3136746d8b995d4bccb87882bdf2146",
+      "href": "./assets/strideCorePlay-2-r1.json",
+      "note": "Bird Dog alterné sur tapis. À contrôler : oppositions bras-jambe, appuis et stabilité du bassin."
     }
   ]
 }
