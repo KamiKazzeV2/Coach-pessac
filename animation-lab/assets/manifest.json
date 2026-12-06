@@ -1,0 +1,21 @@
+{
+  "schema": "stride-animation-lab-manifest-1",
+  "avatar": "male-green",
+  "version": "1.0",
+  "clips": [
+    {
+      "id": "bike",
+      "revision": 1,
+      "hash": "2ef50aad7f3c11f6067214ef7e4da361d75c5cf17b6f54648c46105b857b16ba",
+      "href": "./assets/bike-r1.json",
+      "note": "Prototype de vélo assis, 8 images. À contrôler : contact pied-pédale, rotation continue du pédalier, stabilité de la machine."
+    },
+    {
+      "id": "press",
+      "revision": 1,
+      "hash": "377f04cff2b2f32ea8e5adcd2cfbf96924874dd3b885a2d1ea078572f4aaf2fe",
+      "href": "./assets/press-r1.json",
+      "note": "Prototype Chest Press, 8 images. À contrôler : pivots des bras de levier, trajet des poignées, coudes souples, stabilité du siège et de la colonne."
+    }
+  ]
+}
