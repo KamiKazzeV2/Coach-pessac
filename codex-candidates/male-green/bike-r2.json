@@ -1,0 +1,12 @@
+{
+  "id": "bike",
+  "revision": 2,
+  "avatar": "male-green",
+  "width": 416,
+  "height": 416,
+  "frameCount": 28,
+  "durationMs": 1680,
+  "sizeBytes": 138576,
+  "sha256": "c16b83b3c116d2edf46820c3f950093f7676004e3f437c63ad7ae7956a1c41cd",
+  "notes": "Vélo assis V7. IK à deux longueurs fixes par jambe. Axe fixe, deux bras égaux opposés à 180°; semelles et pédales partagent leur transformée. Un tour continu en avant."
+}

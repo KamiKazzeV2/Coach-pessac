@@ -1,0 +1,12 @@
+{
+  "id": "press",
+  "revision": 2,
+  "avatar": "male-green",
+  "width": 416,
+  "height": 416,
+  "frameCount": 28,
+  "durationMs": 3080,
+  "sizeBytes": 124586,
+  "sha256": "eea42d8b3c2c1aa06a6d957d9e1383735f3372cc70fae05a8544b6edf169e786",
+  "notes": "Presse poitrine V7. Châssis et pivots fixes, rotations de leviers rigides incluant les poignées, mains asservies aux prises et coudes souples. Pieds au sol et dos au dossier."
+}
