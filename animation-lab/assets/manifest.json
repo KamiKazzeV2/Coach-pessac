@@ -79,6 +79,27 @@
       "hash": "e0c902d93e62ffd2afd4492a132363dfb3136746d8b995d4bccb87882bdf2146",
       "href": "./assets/strideCorePlay-2-r1.json",
       "note": "Bird Dog alterné sur tapis. À contrôler : oppositions bras-jambe, appuis et stabilité du bassin."
+    },
+    {
+      "id": "strideMarch",
+      "revision": 1,
+      "hash": "63b47bd806cc075b474a19bd600f04f8fead4991d5c6e35bd3240c9ea31f0b88",
+      "href": "./assets/strideMarch-r1.json",
+      "note": "Marche sur place, cadence de référence 120 pas/min. À contrôler : alternance bras-jambe, appui au sol et cadence."
+    },
+    {
+      "id": "strideWarm-1",
+      "revision": 1,
+      "hash": "7ebb3908be06d6eb13fbe8fcfc1b8d37d75803722db574666c6be8f405e26979",
+      "href": "./assets/strideWarm-1-r1.json",
+      "note": "Variante d’échauffement de la marche sur place, cadence modérée. À contrôler : alternance bras-jambe et stabilité des appuis."
+    },
+    {
+      "id": "strideCoord-1",
+      "revision": 1,
+      "hash": "7bce6c7fceaedb9767c8fb034504448949f0e374e469cc05b4fca53f4d1169c6",
+      "href": "./assets/strideCoord-1-r1.json",
+      "note": "Variante coordination de la marche sur place, cadence ralentie. À contrôler : opposition bras-jambe et contrôle du rythme."
     }
   ]
 }
