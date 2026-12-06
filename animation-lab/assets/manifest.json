@@ -107,6 +107,27 @@
       "hash": "d7edfd1e4049fb0a416440ca5405fb2d81fb06da234356e5669a86996571c756",
       "href": "./assets/strideCircuit-1-r1.json",
       "note": "Squat au poids du corps : vue fixe, appuis ancrés, flexion puis retour debout. Candidate à valider."
+    },
+    {
+      "id": "strideCircuit-2",
+      "revision": 1,
+      "hash": "f69fc890a29807c784d6238a47898208ebf0e786e7e7bbf3af1e74c4b12cd4e7",
+      "href": "./assets/strideCircuit-2-r1.json",
+      "note": "Pompes au mur : mur fixe, paumes et pieds en appui, flexion puis extension. Candidate à valider."
+    },
+    {
+      "id": "strideCool-1",
+      "revision": 1,
+      "hash": "522da26dcb193ad0651bc6a7d0b607b7e73b8caa53b924b4a333b0ea5f120fa6",
+      "href": "./assets/strideCool-1-r1.json",
+      "note": "Marche sur place de retour au calme : deux appuis alternés à 75 pas par minute. Candidate à valider."
+    },
+    {
+      "id": "strideCoord-2",
+      "revision": 1,
+      "hash": "2ae88f066821660488a0597361faaa8e746b667639869ba687d312471dff57a9",
+      "href": "./assets/strideCoord-2-r1.json",
+      "note": "Step Jack : un pas latéral de chaque côté, sans saut, avec les bras qui montent. Candidate à valider."
     }
   ]
 }
