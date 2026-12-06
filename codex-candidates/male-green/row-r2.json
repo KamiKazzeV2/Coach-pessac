@@ -1,0 +1,12 @@
+{
+  "id": "row",
+  "revision": 2,
+  "avatar": "male-green",
+  "notes": "Tirage assis V7, poignée et mouvement du buste issus du clip de base. Paquet supérieur et goupille solidaires; guides et plaques du bas fixes. Course liée au déplacement du câble.",
+  "width": 416,
+  "height": 416,
+  "frameCount": 24,
+  "durationMs": 3000,
+  "sizeBytes": 108542,
+  "sha256": "16866b563e3d528dab827274a46ada58c9641eb803054e920323600caf5ceeba"
+}

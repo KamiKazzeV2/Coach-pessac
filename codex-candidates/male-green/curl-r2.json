@@ -1,0 +1,12 @@
+{
+  "id": "curl",
+  "revision": 2,
+  "avatar": "male-green",
+  "notes": "Curl machine V7, amplitude et poses du levier existant conservées. Groupe sélectionné rigidement translaté sur guides fixes, en contact jointif avec la base au repos.",
+  "width": 416,
+  "height": 416,
+  "frameCount": 30,
+  "durationMs": 3000,
+  "sizeBytes": 83140,
+  "sha256": "1c63f6f47f9205ff0ffc70a73b68bd8941f5dd75122e1104c1a2efccbc5371f5"
+}
