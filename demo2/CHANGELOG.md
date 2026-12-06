@@ -1,3 +1,8 @@
+## V0.44.7
+- Inventaire Maison stocké dans le profil local et inclus dans ses sauvegardes. Aucun partage avec Supabase ni avec les autres profils.
+- Migration de l’inventaire historique pour un appareil à profil unique ; récupération explicite si plusieurs profils.
+- Filtrage défensif des anciennes entrées Maison dans la file de synchronisation.
+
 ## V0.44.6
 - Inventaire Maison : 44 équipements, 5 catégories, charges/résistances/dimensions sélectionnables et valeurs libres.
 - Conservation de l’inventaire existant ; choix rapide des charges en séance et extension des exercices classiques compatibles.
