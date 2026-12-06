@@ -2,12 +2,11 @@
   "id": "strideCool-1",
   "revision": 1,
   "avatar": "male-green",
-  "notes": "Marche sur place V7 de retour au calme. Images identiques au strideMarch validé, cadence abaissée à 75 pas/min, contre 120 pas/min pour le pilote.",
-  "durationMs": 1600,
-  "frameDurationMs": 200,
-  "frameCount": 8,
+  "notes": "Marche V7 de retour au calme, 75 pas/min. Deux demi-foulées opposées, 24 étapes, interpolation géométrique sans fondu et appui conservé.",
   "width": 416,
   "height": 416,
-  "sizeBytes": 42908,
-  "sha256": "e76616cb52e679fef89bf7a986a042e54fff143e88d933816aab832451a19e0b"
+  "frameCount": 24,
+  "durationMs": 1600,
+  "sizeBytes": 126968,
+  "sha256": "96f195e9cff880c539b0f9ed09775bb03fabd05a919dd90c1870f8ffec765228"
 }
