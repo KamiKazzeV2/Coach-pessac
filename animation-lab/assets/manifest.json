@@ -128,6 +128,41 @@
       "hash": "2ae88f066821660488a0597361faaa8e746b667639869ba687d312471dff57a9",
       "href": "./assets/strideCoord-2-r1.json",
       "note": "Step Jack : un pas latéral de chaque côté, sans saut, avec les bras qui montent. Candidate à valider."
+    },
+    {
+      "id": "strideWarm-2",
+      "revision": 1,
+      "hash": "f6df5bd1279f479bc35a5b47174d23e3342be10d98863160a8f202f15fce1d50",
+      "href": "./assets/strideWarm-2-r1.json",
+      "note": "Cercles de bras en échauffement : rotation continue, appuis stables et mains visibles. Candidate à valider."
+    },
+    {
+      "id": "strideCool-2",
+      "revision": 1,
+      "hash": "eac9a0d69d3efc4e8d68298edd6fabd00903fd8a96b03589e4965b1f41a94691",
+      "href": "./assets/strideCool-2-r1.json",
+      "note": "Cercles de bras en retour au calme : même geste V7, cadence plus lente et mouvement complet. Candidate à valider."
+    },
+    {
+      "id": "strideCorePlay-3",
+      "revision": 1,
+      "hash": "950c0c62bb3fdcfeef74870de1bbcf7f8e0ba666bacc550c63c609cf765eee84",
+      "href": "./assets/strideCorePlay-3-r1.json",
+      "note": "Tenue à quatre appuis : paumes et genoux posés, respiration légère sans lever de membre. Candidate à valider."
+    },
+    {
+      "id": "pec",
+      "revision": 1,
+      "hash": "ef273d185cd41b8f5ee71571079b2cbb2169ae1aeb626d157f38aabaa053e869",
+      "href": "./assets/pec-r1.json",
+      "note": "Pec Deck : ouverture et fermeture, châssis fixe, poignées et leviers solidaires. Candidate à valider."
+    },
+    {
+      "id": "ergrow",
+      "revision": 1,
+      "hash": "14ec0ca937eb7de11933781c9c1b5ae58e901b1f52f9d322d155163c27845602",
+      "href": "./assets/ergrow-r1.json",
+      "note": "Rameur : poussée des jambes, redressement et tirage, puis retour contrôlé. Candidate à valider."
     }
   ]
 }
