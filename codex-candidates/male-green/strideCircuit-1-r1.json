@@ -1,0 +1,12 @@
+{
+  "id": "strideCircuit-1",
+  "revision": 1,
+  "avatar": "male-green",
+  "notes": "Squat poids du corps V7, vue fixe de trois quarts. Hanches vers l’arrière, pieds à plat, amplitude confortable. Interpolation déterministe à points d’appui fixes.",
+  "durationMs": 2400,
+  "frameCount": 24,
+  "width": 416,
+  "height": 416,
+  "sizeBytes": 120452,
+  "sha256": "e447c2f087590e0f9be1c316e2bccf20aa2647fc1adb9d5c54de8573be2ae1ad"
+}
