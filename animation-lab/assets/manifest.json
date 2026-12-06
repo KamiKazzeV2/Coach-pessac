@@ -23,6 +23,20 @@
       "hash": "7e2090d705c19a2fca5aa0f3e76add49bb217c867120b342b1ac2ddbea544e26",
       "href": "./assets/row-r1.json",
       "note": "Candidate tirage assis, 8 images. Contrôler le contact poitrine/appui, la traction du câble, la géométrie de la colonne et les appuis de pieds (plateformes ajoutées par rapport à la référence mannequin)."
+    },
+    {
+      "id": "glutebridge",
+      "revision": 1,
+      "hash": "a61c6f075b7fbeee5740f26925446eb2d6dccf85f024db2bd915154afeecb237",
+      "href": "./assets/glutebridge-r1.json",
+      "note": "Pont fessier sans charge, vue latérale fixe. À contrôler : pieds et épaules stables, extension des hanches, amplitude sans cambrure."
+    },
+    {
+      "id": "wallpress",
+      "revision": 1,
+      "hash": "f4626c3a4c9a232fd8ff81b5ce56b3f267937129b66c72acfa28b32dd3dacca6",
+      "href": "./assets/wallpress-r1.json",
+      "note": "Développé de ballon sans lancer, vue de face fixe. À contrôler : appuis, trajectoire verticale du ballon et maintien du buste."
     }
   ]
 }
