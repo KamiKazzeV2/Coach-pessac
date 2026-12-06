@@ -163,6 +163,20 @@
       "hash": "14ec0ca937eb7de11933781c9c1b5ae58e901b1f52f9d322d155163c27845602",
       "href": "./assets/ergrow-r1.json",
       "note": "Rameur : poussée des jambes, redressement et tirage, puis retour contrôlé. Candidate à valider."
+    },
+    {
+      "id": "cablefly",
+      "revision": 1,
+      "hash": "dd2d3b36a2ca4a934c62c568a602d61c27c501dd993b7062e29d9faf67c02c44",
+      "href": "./assets/cablefly-r1.json",
+      "note": "Écartés debout : écartement puis rapprochement symétrique, câbles tendus et pied d’appui stable."
+    },
+    {
+      "id": "ergski",
+      "revision": 1,
+      "hash": "97c07361bf0338d36d2f24129fad6cd644e5bbda7fa2acfdf6441d32477aca9c",
+      "href": "./assets/ergski-r1.json",
+      "note": "SkiErg : tirage simultané des deux poignées jusqu’aux cuisses, flexion des hanches et remontée contrôlée."
     }
   ]
 }
