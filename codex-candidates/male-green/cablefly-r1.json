@@ -1,0 +1,12 @@
+{
+  "id": "cablefly",
+  "revision": 1,
+  "avatar": "male-green",
+  "width": 416,
+  "height": 416,
+  "frameCount": 28,
+  "durationMs": 3080,
+  "sizeBytes": 81958,
+  "sha256": "122bc2267d855fac1e667464c016ca948f73b7928ece4b10cfa88cabd310efe2",
+  "notes": "Cable Fly V7, départ écarté et rapprochement devant le buste. Double câble routé par les guides fixes hauts, prises solidaires, coudes souples et appuis fixes."
+}
