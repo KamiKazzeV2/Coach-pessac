@@ -28,7 +28,16 @@ for (let i=0; i<chunks.length; i++) {
 assert.equal(entries[0]?.version,version,'First release heading must match VERSION');
 assert.equal(new Set(entries.map(e=>e.version)).size,entries.length,'Duplicate release number');
 assert(archiveNote,'Missing archive note');
-const output=JSON.stringify({currentVersion:version,entries,archiveNote},null,2)+'\n';
+const early = log.split(/^## Premières démos \(ancienne numérotation\)\s*$/m)[1] ?? '';
+const draftHeadings = [...early.matchAll(/^### Démo (V[1-9])\s*$/gm)];
+const prototypes = draftHeadings.map((m,i)=>{
+  const body=early.slice(m.index+m[0].length,draftHeadings[i+1]?.index ?? early.length);
+  const summary=body.split(/\r?\n/).filter(line=>line.startsWith('- ')).map(line=>line.slice(2).trim()).filter(Boolean);
+  assert(summary.length,'Missing prototype notes for '+m[1]);
+  return {label:m[1],summary};
+});
+assert.equal(prototypes.map(p=>p.label).join(','),'V9,V8,V7,V6,V5,V4,V3,V2,V1','Keep all confirmed first demos');
+const output=JSON.stringify({currentVersion:version,entries,archiveNote,prototypes},null,2)+'\n';
 const destination=path.join(root,'release-history.json');
 if (process.argv.includes('--check')) assert.equal(fs.readFileSync(destination,'utf8'),output,'Regenerate release-history.json from CHANGELOG.md');
 else fs.writeFileSync(destination,output);

@@ -1,6 +1,12 @@
 {
-  "currentVersion": "0.44.13",
+  "currentVersion": "0.44.14",
   "entries": [
+    {
+      "version": "0.44.14",
+      "summary": [
+        "Ajout des premières démos Coach Pessac V1 à V9 dans À propos, avec le passage de V9 à V0.9.0."
+      ]
+    },
     {
       "version": "0.44.13",
       "summary": [
@@ -740,5 +746,66 @@
       ]
     }
   ],
-  "archiveNote": "Les premiers prototypes sont mentionnés dans les anciens échanges et les premiers commits, mais aucun changelog V0.1 à V0.8 n’a été retrouvé. La plus ancienne version numérotée confirmée est la V0.9.0. Les entrées reconstituées ne prouvent pas à elles seules la date de mise en ligne publique."
+  "archiveNote": "Les premières démos de Coach Pessac ont été nommées V1 à V9 dans les échanges du projet. La V9 a ensuite été renommée V0.9.0 : il ne s’agissait pas d’une V1 officielle. Les entrées reconstituées ne prouvent pas à elles seules la date de mise en ligne publique.",
+  "prototypes": [
+    {
+      "label": "V9",
+      "summary": [
+        "Onglet Santé réorganisé : mesures datées, édition et suppression, courbes, comparaison, photos de progression, alerte de doublon et sauvegarde/restauration.",
+        "La Démo V9 est ensuite renommée V0.9.0. C’est le début de la numérotation actuelle dans le dépôt."
+      ]
+    },
+    {
+      "label": "V8",
+      "summary": [
+        "Premières photos de référence des machines dans les séances A et B, à la place des schémas ; agrandissement dans Technique.",
+        "Les images sont alors chargées depuis des sites externes, pas encore disponibles hors connexion."
+      ]
+    },
+    {
+      "label": "V7",
+      "summary": [
+        "Désactivation du zoom accidentel au double-tap et ajustement de la taille des champs pour Safari. Le pincement reste possible."
+      ]
+    },
+    {
+      "label": "V6",
+      "summary": [
+        "Réglages numériques adaptés à chaque type de machine, avec boutons plus et moins, sauvegarde immédiate et note facultative.",
+        "Conservation des réglages et des anciennes notes entre les séries et les séances."
+      ]
+    },
+    {
+      "label": "V5",
+      "summary": [
+        "Le visuel de la machine passe au-dessus des explications dans Technique. Les réglages numériques dédiés ne sont encore qu’une proposition à ce stade."
+      ]
+    },
+    {
+      "label": "V4",
+      "summary": [
+        "Démo HTML présentée pour tester les illustrations intégrées, les chronomètres, le report d’exercice et les durées de séance. L’aperçu HTML sur iPhone ne permettait pas de tester correctement l’application.",
+        "Transition vers la Démo indépendante hébergée sur GitHub, installable sur iPhone ; l’interface de séance évolue avec des écrans séparés Technique, Réglages et Alternatives."
+      ]
+    },
+    {
+      "label": "V3",
+      "summary": [
+        "Démo d’essai enrichie, avec historique séparé. Les visuels restent des schémas et des liens ; l’installation comme app et les photos intégrées restent à faire."
+      ]
+    },
+    {
+      "label": "V2",
+      "summary": [
+        "Prototype HTML enrichi : navigation, guidage de séance, historique, graphiques et statistiques, mesures et sauvegardes JSON. Le fonctionnement complet sur iPhone n’est pas encore vérifié."
+      ]
+    },
+    {
+      "label": "V1",
+      "summary": [
+        "Premier prototype HTML Coach Pessac : séance guidée, séries, répétitions, charges et chronomètres.",
+        "Séparation d’une démo de test et de l’usage réel, avec historique indépendant et récupérations raccourcies dans la démo."
+      ]
+    }
+  ]
 }

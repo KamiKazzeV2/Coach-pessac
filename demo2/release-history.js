@@ -63,6 +63,22 @@
             record.append(list);
             return record;
           });
+        const prototypes = Array.isArray(history?.prototypes) ? history.prototypes.filter(entry =>
+          typeof entry?.label === 'string' && /^V[1-9]$/.test(entry.label) &&
+          Array.isArray(entry.summary) && entry.summary.length &&
+          entry.summary.every(line => typeof line === 'string')) : [];
+        if (prototypes.length) {
+          const firstDemos = item('details');
+          firstDemos.append(item('summary', 'Premières démos · V1 à V9'));
+          firstDemos.append(item('p', 'Ancienne numérotation de Coach Pessac, avant la V0.9.0. Ce ne sont pas des versions officielles de STRIDE.'));
+          for (const entry of prototypes) {
+            firstDemos.append(item('h4', 'Démo ' + entry.label));
+            const list = item('ul');
+            entry.summary.forEach(line => list.append(item('li', line)));
+            firstDemos.append(list);
+          }
+          details.splice(1, 0, firstDemos);
+        }
         if (typeof history.archiveNote === 'string' && history.archiveNote.trim()) {
           details.push(item('p', history.archiveNote));
         }
