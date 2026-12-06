@@ -1,0 +1,12 @@
+{
+  "id": "strideCircuit-3",
+  "revision": 1,
+  "avatar": "male-green",
+  "width": 416,
+  "height": 416,
+  "frameCount": 32,
+  "durationMs": 3200,
+  "sizeBytes": 143852,
+  "sha256": "252d3a38d16fca285cf332ed235bda37e1da47d33ca613eb1c49d5defda0f1b1",
+  "notes": "Patineur V7 sans saut. Transfert latéral complet entre les chaussures d’appui, retour en double appui et passage de la jambe libre derrière l’appui. Appui gauche/droit conservé par calques distincts."
+}
