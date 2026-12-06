@@ -1,3 +1,8 @@
+## V0.44.8
+- Ajout, modification, suppression de matériel personnalisé, par profil local uniquement.
+- Association facultative avec un type connu et charges disponibles ; prise en compte dans les exercices compatibles et le filtrage des vidéos.
+- Les types inconnus restent enregistrés sans prescription automatique.
+
 ## V0.44.7
 - Inventaire Maison stocké dans le profil local et inclus dans ses sauvegardes. Aucun partage avec Supabase ni avec les autres profils.
 - Migration de l’inventaire historique pour un appareil à profil unique ; récupération explicite si plusieurs profils.
