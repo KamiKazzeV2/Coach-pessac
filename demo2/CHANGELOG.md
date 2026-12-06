@@ -1,3 +1,8 @@
+## V0.44.9
+- Première sélection de Maison : ouverture de l’inventaire lors de la création du profil, de la confirmation ou du changement de lieu, sans étape pour les clubs.
+- Inventaire vide accepté, report possible sans bloquer la séance, modification ultérieure et inventaires existants conservés.
+- Vérification syntaxique et six tests de décision ; interface iPhone à valider.
+
 ## V0.44.8
 - Ajout, modification, suppression de matériel personnalisé, par profil local uniquement.
 - Association facultative avec un type connu et charges disponibles ; prise en compte dans les exercices compatibles et le filtrage des vidéos.
