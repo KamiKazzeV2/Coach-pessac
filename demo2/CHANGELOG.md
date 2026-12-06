@@ -1,3 +1,11 @@
+## V0.44.3 — Découverte YouTube et jeunes sportifs
+
+- Séances classiques adaptées aux jeunes sportifs dès 10 ans, sans validation parentale systématique, catalogue initial enrichi et rotation renforcée.
+- Priorité aux créateurs francophones connus et aux disciplines déjà pratiquées.
+- Recherche ciblée YouTube et recherche API facultative (clé locale restreinte à configurer), avec repli catalogue en cas d'échec.
+- Filtrage conservateur des nouvelles références juniors, sans objectifs corporels ni effort extrême ; métadonnées publiques, vidéos non visionnées intégralement.
+- Syntaxe JS et 10 cas du filtre vidéo vérifiés ; lecture iPhone et API réelle à tester.
+
 ## 0.42.5
 - Bibliothèque : 94/94 exercices statiques associés à des références visuelles (93 directes, cardio composite), contre 35/94 auparavant. Vignettes et panneaux complémentaires pour les circuits, crédit et licence lorsque renseignés.
 - Intégration dans la démo à la demande de l'utilisateur. Couverture statique et syntaxe contrôlées ; chargement réel, précision de tous les visuels, droits des sources externes et rendu Safari/iPhone encore à vérifier. Pas de modification des profils, des salles, du moteur ni de Supabase.
