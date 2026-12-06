@@ -1,0 +1,12 @@
+{
+  "id": "ergstairs",
+  "revision": 1,
+  "avatar": "male-green",
+  "width": 416,
+  "height": 416,
+  "frameCount": 28,
+  "durationMs": 1867,
+  "sizeBytes": 76668,
+  "sha256": "41347616f2e1dd62c14b6f1ea8618cf19d9d1aed17cb29e61170e49cb1617f23",
+  "notes": "Escalier rotatif V7, console et rampes fixes. Marches successives rigides. Chaque semelle suit la marche pendant l’appui, puis revient au palier supérieur; alternance sans saut."
+}
