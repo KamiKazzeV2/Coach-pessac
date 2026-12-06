@@ -16,6 +16,13 @@
       "hash": "377f04cff2b2f32ea8e5adcd2cfbf96924874dd3b885a2d1ea078572f4aaf2fe",
       "href": "./assets/press-r1.json",
       "note": "Prototype Chest Press, 8 images. À contrôler : pivots des bras de levier, trajet des poignées, coudes souples, stabilité du siège et de la colonne."
+    },
+    {
+      "id": "row",
+      "revision": 1,
+      "hash": "7e2090d705c19a2fca5aa0f3e76add49bb217c867120b342b1ac2ddbea544e26",
+      "href": "./assets/row-r1.json",
+      "note": "Candidate tirage assis, 8 images. Contrôler le contact poitrine/appui, la traction du câble, la géométrie de la colonne et les appuis de pieds (plateformes ajoutées par rapport à la référence mannequin)."
     }
   ]
 }
