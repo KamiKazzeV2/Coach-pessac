@@ -1,0 +1,12 @@
+{
+  "id": "strideCoord-2",
+  "revision": 1,
+  "avatar": "male-green",
+  "notes": "Step Jack V7 : pas latéral alterné avec appui unilatéral constant, bras bas puis à l’horizontale puis en V. Pose du pied à l’extérieur, retour pieds joints. Un cycle droite-gauche en 2,88 s.",
+  "width": 416,
+  "height": 416,
+  "frameCount": 32,
+  "durationMs": 2880,
+  "sizeBytes": 137474,
+  "sha256": "e164742cee643d296f54891817218e5ded16bd46e12916b45cef03009cfb4aaa"
+}
