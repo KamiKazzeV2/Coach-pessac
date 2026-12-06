@@ -100,6 +100,13 @@
       "hash": "7bce6c7fceaedb9767c8fb034504448949f0e374e469cc05b4fca53f4d1169c6",
       "href": "./assets/strideCoord-1-r1.json",
       "note": "Variante coordination de la marche sur place, cadence ralentie. À contrôler : opposition bras-jambe et contrôle du rythme."
+    },
+    {
+      "id": "strideCircuit-1",
+      "revision": 1,
+      "hash": "d7edfd1e4049fb0a416440ca5405fb2d81fb06da234356e5669a86996571c756",
+      "href": "./assets/strideCircuit-1-r1.json",
+      "note": "Squat au poids du corps : vue fixe, appuis ancrés, flexion puis retour debout. Candidate à valider."
     }
   ]
 }
