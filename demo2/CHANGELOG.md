@@ -1,3 +1,9 @@
+## V0.44.5
+- Recherche YouTube centralisée via Supabase, clé secrète côté serveur.
+- Cache partagé et plafond de 100 recherches quotidiennes, protection contre les rafales.
+- Suppression du réglage de clé sur les appareils ; bouton Actualiser les suggestions.
+- Appel réel YouTube à vérifier sur appareil connecté.
+
 ## V0.44.3 — Découverte YouTube et jeunes sportifs
 
 - Séances classiques adaptées aux jeunes sportifs dès 10 ans, sans validation parentale systématique, catalogue initial enrichi et rotation renforcée.
