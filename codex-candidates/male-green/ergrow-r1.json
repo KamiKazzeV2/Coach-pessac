@@ -1,0 +1,12 @@
+{
+  "id": "ergrow",
+  "revision": 1,
+  "avatar": "male-green",
+  "width": 416,
+  "height": 416,
+  "frameCount": 32,
+  "durationMs": 3200,
+  "sizeBytes": 102600,
+  "sha256": "7600ee6425bb8b856c654c8fc7eb03f316002783a6a92977869715966eb05197",
+  "notes": "Rameur à volant V7. Rail, volant et cale-pieds sanglés sur calque fixe. Le siège suit le bassin. Poussée des jambes bras longs, redressement, tirage; ordre inversé au retour, plus lent. Câble entre la poignée et la sortie du volant."
+}
