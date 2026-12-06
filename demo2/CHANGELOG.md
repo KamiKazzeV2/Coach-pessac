@@ -1,3 +1,13 @@
+# STRIDE Démo — Notes de version
+
+Les premiers prototypes sont mentionnés dans les anciens échanges et les premiers commits, mais aucun changelog V0.1 à V0.8 n’a été retrouvé. La plus ancienne version numérotée confirmée est la V0.9.0. Les entrées reconstituées ne prouvent pas à elles seules la date de mise en ligne publique.
+
+Sources : [journal de la première Démo](https://github.com/KamiKazzeV2/Coach-pessac/blob/b6145048b51904b4c1290329088f0bedc52f883d/demo/CHANGELOG.md) et [journal de la Démo 2 avant consolidation](https://github.com/KamiKazzeV2/Coach-pessac/blob/b6145048b51904b4c1290329088f0bedc52f883d/demo2/CHANGELOG.md). Les entrées reconstituées sont liées aux commits correspondants.
+
+## V0.44.13
+- Historique des versions accessible depuis À propos, avec les nouveautés de la version actuelle en premier.
+- Réunion des deux anciens journaux et ajout des entrées retrouvées dans GitHub. Les prototypes non numérotés restent signalés séparément.
+
 ## V0.44.12
 - Nouvelle icône STRIDE Démo : les deux avatars manga recadrés et « DÉMO » sous STRIDE.
 - Devise « Un pas de plus, à chaque séance. » affichée sur l’accueil. Aucun changement de données ou de logique de séance.
@@ -34,37 +44,140 @@
 - Suppression du réglage de clé sur les appareils ; bouton Actualiser les suggestions.
 - Appel réel YouTube à vérifier sur appareil connecté.
 
-## V0.44.3 — Découverte YouTube et jeunes sportifs
+## V0.44.4
+- Nouvelle icône sportive pour l’ajout de la Démo sur iPhone et son installation comme application web.
+- Entrée reconstituée d’après GitHub : [26b0471](https://github.com/KamiKazzeV2/Coach-pessac/commit/26b0471).
 
+## V0.44.3 — Découverte YouTube et jeunes sportifs
 - Séances classiques adaptées aux jeunes sportifs dès 10 ans, sans validation parentale systématique, catalogue initial enrichi et rotation renforcée.
 - Priorité aux créateurs francophones connus et aux disciplines déjà pratiquées.
 - Recherche ciblée YouTube et recherche API facultative (clé locale restreinte à configurer), avec repli catalogue en cas d'échec.
 - Filtrage conservateur des nouvelles références juniors, sans objectifs corporels ni effort extrême ; métadonnées publiques, vidéos non visionnées intégralement.
 - Syntaxe JS et 10 cas du filtre vidéo vérifiés ; lecture iPhone et API réelle à tester.
 
-## 0.42.5
+## V0.44.2
+- Enrichissement du catalogue de séances guidées : corde à sauter, boxe, Pilates et activités sportives plus variées pour les jeunes.
+- Entrée reconstituée d’après GitHub : [f25ed3a](https://github.com/KamiKazzeV2/Coach-pessac/commit/f25ed3a).
+
+## V0.44.1
+- Lecteur YouTube intégré avec aperçu ; propositions vidéo pour adultes classées selon les objectifs du profil.
+- Entrée reconstituée d’après GitHub : [3334a21](https://github.com/KamiKazzeV2/Coach-pessac/commit/3334a21).
+
+## V0.44.0
+- Écran d’entraînement ajusté à la hauteur disponible pour enlever le défilement vertical superflu.
+- Entrée reconstituée d’après GitHub : [e290e1c](https://github.com/KamiKazzeV2/Coach-pessac/commit/e290e1c).
+
+## V0.43.9
+- Nombre de séries et de répétitions agrandi dans l’écran d’exercice.
+- Entrée reconstituée d’après GitHub : [2cbddd1](https://github.com/KamiKazzeV2/Coach-pessac/commit/2cbddd1).
+
+## V0.43.8
+- Les adultes peuvent dépasser certaines recommandations de séries après confirmation explicite ; les garde-fous restent applicables.
+- Entrée reconstituée d’après GitHub : [14cfcfe](https://github.com/KamiKazzeV2/Coach-pessac/commit/14cfcfe).
+
+## V0.43.7
+- Reprise d’une séance inachevée dans une autre salle, avec suivi du lieu dans l’historique.
+- Entrée reconstituée d’après GitHub : [bc22c21](https://github.com/KamiKazzeV2/Coach-pessac/commit/bc22c21).
+
+## V0.43.6
+- Un appareil occupé peut être retenté après un exercice intermédiaire, sans boucle de report.
+- Entrée reconstituée d’après GitHub : [1530f0d](https://github.com/KamiKazzeV2/Coach-pessac/commit/1530f0d).
+
+## V0.43.5
+- Accès rapide aux actions d’exercice et au signalement d’un appareil depuis la séance.
+- Entrée reconstituée d’après GitHub : [773848f](https://github.com/KamiKazzeV2/Coach-pessac/commit/773848f).
+
+## V0.43.4
+- La récupération conseillée laisse le choix à l’utilisateur ; une option de renforcement limitée reste accessible lorsque les garde-fous le permettent.
+- Entrée reconstituée d’après GitHub : [96e4eb5](https://github.com/KamiKazzeV2/Coach-pessac/commit/96e4eb5).
+
+## V0.43.3
+- Bouton « Passer ou adapter l’exercice » sous la validation : accès direct aux options de report, remplacement ou signalement.
+- Entrée reconstituée d’après GitHub : [3f0ebd1](https://github.com/KamiKazzeV2/Coach-pessac/commit/3f0ebd1).
+
+## V0.43.2
+- Carrousel des illustrations mieux ajusté sur mobile ; balayage en plein écran, indicateurs et conservation de l’image sélectionnée en fermant.
+- Entrée reconstituée d’après GitHub : [d5e272f](https://github.com/KamiKazzeV2/Coach-pessac/commit/d5e272f), [ab9b262](https://github.com/KamiKazzeV2/Coach-pessac/commit/ab9b262).
+
+## V0.43.1
+- Nombre de séries adapté aux objectifs, à l’historique, à la charge hebdomadaire et au temps disponible ; ajustements manuels encadrés.
+- Entrée reconstituée d’après GitHub : [465c379](https://github.com/KamiKazzeV2/Coach-pessac/commit/465c379).
+
+## V0.43.0
+- Intégration du catalogue mannequin accepté dans les fiches des exercices et du carrousel de balayage.
+- Entrée reconstituée d’après GitHub : [5b82816](https://github.com/KamiKazzeV2/Coach-pessac/commit/5b82816), [04cc09e](https://github.com/KamiKazzeV2/Coach-pessac/commit/04cc09e).
+
+## V0.42.5
 - Bibliothèque : 94/94 exercices statiques associés à des références visuelles (93 directes, cardio composite), contre 35/94 auparavant. Vignettes et panneaux complémentaires pour les circuits, crédit et licence lorsque renseignés.
 - Intégration dans la démo à la demande de l'utilisateur. Couverture statique et syntaxe contrôlées ; chargement réel, précision de tous les visuels, droits des sources externes et rendu Safari/iPhone encore à vérifier. Pas de modification des profils, des salles, du moteur ni de Supabase.
 - VERSION, version affichée et cache PWA harmonisés.
 
-## 0.40.1
+## V0.42.4
+- Noms d’affichage de salles partagés, sélection tenant compte des salles archivées et masquage local réversible.
+- Entrée reconstituée d’après GitHub : [3d88bfd](https://github.com/KamiKazzeV2/Coach-pessac/commit/3d88bfd).
+
+## V0.42.3
+- Confirmation explicite de la salle pour les anciens profils avant la prochaine séance.
+- Entrée reconstituée d’après GitHub : [686642c](https://github.com/KamiKazzeV2/Coach-pessac/commit/686642c).
+
+## V0.42.2
+- Salle choisie conservée ; retour des visuels de tirage vertical et de Pallof ; sécurisation de la navigation technique.
+- Entrée reconstituée d’après GitHub : [e9e0033](https://github.com/KamiKazzeV2/Coach-pessac/commit/e9e0033).
+
+## V0.42.1
+- Choix explicite de la salle, nommage uniforme des nouvelles salles, aperçu d’exercice et priorisation des visuels de référence.
+- Entrée reconstituée d’après GitHub : [66d4efc](https://github.com/KamiKazzeV2/Coach-pessac/commit/66d4efc).
+
+## V0.42.0
+- Sélecteur d’avatars validé, objectifs demandés à la création du profil et renouvellement du cycle.
+- Entrée reconstituée d’après GitHub : [6fede04](https://github.com/KamiKazzeV2/Coach-pessac/commit/6fede04).
+
+## V0.41.6
+- Noms définitifs des énergies et lien vers la galerie d’avatars indépendante.
+- Entrée reconstituée d’après GitHub : [49066a0](https://github.com/KamiKazzeV2/Coach-pessac/commit/49066a0).
+
+## V0.41.5
+- Sept palettes distinctes, avatars sélectionnables et correction du focus automatique dans le choix du profil.
+- Entrée reconstituée d’après GitHub : [1522804](https://github.com/KamiKazzeV2/Coach-pessac/commit/1522804).
+
+## V0.41.4
+- Ajout de références vidéo pour la corde et le cardio-boxing ; actions de reprise de séance harmonisées.
+- Entrée reconstituée d’après GitHub : [c76705a](https://github.com/KamiKazzeV2/Coach-pessac/commit/c76705a).
+
+## V0.41.3
+- Reprise des séances inachevées et circuits actifs plus adaptés au niveau des jeunes sportifs.
+- Entrée reconstituée d’après GitHub : [68cac95](https://github.com/KamiKazzeV2/Coach-pessac/commit/68cac95).
+
+## V0.41.2
+- Ajustements des garde-fous pour les entraînements à domicile et des références vidéo.
+- Entrée reconstituée d’après GitHub : [a18899d](https://github.com/KamiKazzeV2/Coach-pessac/commit/a18899d).
+
+## V0.41.1
+- Parcours d’accueil pour les jeunes, réglages d’autorisation, adaptation liée au sommeil et durées mieux calculées.
+- Entrée reconstituée d’après GitHub : [ea8bcae](https://github.com/KamiKazzeV2/Coach-pessac/commit/ea8bcae).
+
+## V0.41.0
+- Matériel de la salle Maison réservé au profil, coaching junior, premières séances guidées en vidéo et menu recentré.
+- Entrée reconstituée d’après GitHub : [a85d3f4](https://github.com/KamiKazzeV2/Coach-pessac/commit/a85d3f4).
+
+## V0.40.1
 - Accueil : photo de profil affichée dans un bouton circulaire de taille fixe, centrée et recadrée sans déformation ; débordement masqué. Aucun changement de la photo enregistrée ni de l’écran de profils. Syntaxe et règles CSS vérifiées dans le code ; rendu Safari/iPhone à vérifier.
 
-## 0.40.0
+## V0.40.0
 - Accueil : lancement direct de la séance, sans questionnaire sommeil obligatoire ni confirmation des simples adaptations du coach. Le bilan sommeil/récupération reste accessible volontairement dans Santé ; les restrictions médicales et la confirmation initiale par profil restent actives.
 - Une mauvaise récupération autodéclarée réduit la dose sans exclure systématiquement tous les muscles récemment sollicités. Les alertes justifiées restent bloquantes. En cas de renforcement réellement indisponible, motif explicite et proposition de récupération douce si compatible ; cette activité est journalisée sans valider la séance du programme.
 - Parcours : frise des semaines et séances terminées, partielles, annulées, en cours et à venir ; liens vers le journal ; en séance, aperçu des exercices et retour à l’exercice actuel. Plus de second bouton de démarrage. Navigation des semaines du programme améliorée et détails historiques issus du journal.
 - Contrôles : 84 assertions du moteur, 142 848 configurations, 13 assertions du journal ; 10 contrôles supplémentaires de lancement/navigation simulés et contrôle de non-validation du programme par une récupération complémentaire. Aucun test visuel ou tactile Safari/iPhone réalisé.
 
-## 0.39.2
+## V0.39.2
 - Journal : distinction entre exercices terminés (vert), partiels (orange), non réalisés/annulés (rouge) et anciennes données non vérifiables (gris). Affichage de la durée réelle et prévue, des séries réellement validées et prescrites, des motifs, des substitutions et des exercices retirés ou non atteints. Conservation des durées de cardio interrompues et du plan initial. Les anciennes séances sont interprétées à partir des données disponibles, sans inventer les motifs manquants.
 - Tests : 13 assertions ciblées reproductibles via `node demo2/tests/journal-regression.cjs` ; banc du coach : 77 assertions et 142 848 configurations, sans régression sur le premier correctif. Aucun essai visuel Safari/iPhone effectué.
 
-## 0.39.1
+## V0.39.1
 - Confirmation initiale de l’état avant reprise mémorisée dans chaque profil après acceptation explicite. Plus de confirmation répétitive à chaque séance ; modification possible dans Objectifs. Annulation sans changement, suspension médicale et contrôles de récupération conservés.
 - Tests : 5 assertions sur la confirmation (première acceptation, répétition, suspension, état déjà renseigné, annulation) ; 77 assertions et 142 848 configurations du banc existant exécutées sans régression. Test iPhone non exécuté.
 
-## 0.39.0
+## V0.39.0
 - Bilan quotidien facultatif du sommeil, de la qualité du sommeil, du stress, de l’énergie et des courbatures ; modulation conservatrice de la prescription ; suspension en présence de symptômes inhabituels, sans diagnostic.
 - Date d’épreuve facultative : charge de salle allégée à l’approche et après l’épreuve, pas de séance prescrite le jour de l’épreuve. Il ne s’agit pas d’un plan technique ou d’une garantie de préparation à une compétition.
 - Historique comparé sur plusieurs cycles et jours distincts : progression conditionnée à deux séances comparables, détection prudente de stagnation et de fatigue, bilan des exercices et de la tolérance. Pas d’estimation de force maximale. Progression cardio par activité sur huit semaines glissantes.
@@ -76,7 +189,7 @@
 - Références : ACSM 2026 PMID 41843416 ; périodisation PMID 35044672 ; sommeil et sport PMID 33144349 ; suivi subjectif de récupération BJSM 50:281 ; affûtage endurance PMID 37163550 ; entraînement concurrent PMID 34757594. Les valeurs d’allègement, fenêtres de récupération, seuils et règles de progression sont des heuristiques conservatrices de STRIDE, non des seuils cliniques validés.
 - Limites avant diffusion officielle : validation terrain des profils, test Safari/PWA et import sur iPhone, évaluation du modèle IA sur textes français réels, synchronisation native des capteurs et préparation technique propre à chaque sport.
 
-## 0.38.0
+## V0.38.0
 - Phases du cycle (adaptation, consolidation, progression selon les résultats, bilan), jusqu’à 12 semaines en réglage manuel. Progression des séries conditionnée à deux séances bien tolérées, progression cardio propre à l’activité et au cycle.
 - Préparation physique orientée course, vélo/VTT, raquette, sports collectifs : choix explicite de la discipline en cas de plusieurs sports ; exercices adaptés au catalogue ; fréquence sportive extérieure et journal local (date, durée, effort) pris en compte pour moduler la récupération. Le journal externe ne valide pas de séance STRIDE.
 - Déclaration préalable de l’état avant reprise, suspension si avis médical requis, y compris reprise de séance ; exclusions de mouvements supplémentaires. Pas de diagnostic ou de prescription de rééducation.
@@ -85,76 +198,228 @@
 - Contrôle supplémentaire sur le code relu à son commit : 80 640 configurations multi-objectifs, toutes positions de semaine, historique, restrictions, sports externes et équipements (77 664 acceptées, 2 976 refusées) ; 32 assertions ciblées. Script reproductible : `node demo2/tests/coach-regression.cjs`.
 - Références : ACSM 2026 doi:10.1249/MSS.0000000000003897 ; périodisation PMID 35044672 ; endurance combinée PMID 34757594 ; cyclisme PMID 40632222 ; course PMID 38165636 ; padel PMID 37337550 ; dépistage avant activité doi:10.1249/FIT.0000000000000202.
 
-## 0.37.1
+## V0.37.1
 - Audit du coach : volume indirect estimé, récupération 48 h, progression prudente, restrictions manuelles, exclusion des mouvements douloureux, refus des séances vides, chronomètre et validation des séances partielles, prévention du double comptage, aperçu des prescriptions, cardio orienté course/vélo, corrections de synchronisation.
 - Contrôles sur code enregistré : 107 520 cas synthétiques (73 020 acceptés, 34 500 refusés), 21 assertions ciblées, 12 assertions de cycle de séance simulé, syntaxe JavaScript. Pas de validation clinique ni de test Safari iPhone.
 
-## 0.37.0
+## V0.37.0
 - Moteur de coaching fondé sur les objectifs pondérés, répartition hebdomadaire, doses par exercice, budget de durée, volume glissant, récupération et équivalences biomécaniques. Analyse locale multi-objectifs. 21 504 cas synthétiques contrôlés (catalogue complet, historique vide).
 - Références : ACSM 2026 doi:10.1249/MSS.0000000000003897 ; split/full body doi:10.1519/JSC.0000000000004774 ; IUSCA doi:10.47206/ijsc.v1i1.81 ; entraînement concurrent doi:10.1007/s40279-021-01587-7. Seuils conservateurs propres à STRIDE, non validés cliniquement.
 
-## 0.36.1
+## V0.36.1
 - Répartition hebdomadaire selon les objectifs principaux et complémentaires, séances haut/bas ciblées et intitulés explicites.
 
-## 0.36.0
+## V0.36.0
 - Thèmes par profil, personnages manga Émeraude et Améthyste, progression rectangulaire et animation après séance complète.
 
-## 0.35.13
+## V0.35.14
+- Thèmes et apparence personnalisables par profil.
+- Entrée reconstituée d’après GitHub : [9d7dcd2](https://github.com/KamiKazzeV2/Coach-pessac/commit/9d7dcd2).
+
+## V0.35.13
 - Accueil : carte programme plus graphique et compacte.
 
-## 0.35.12
+## V0.35.12
 - Accueil : accès au programme explicite, semaine et prochaine séance.
 
-## 0.35.11
+## V0.35.11
 - Journal compact regroupé par programme et date, sections dépliables.
 
-## 0.35.10
+## V0.35.10
 - Journal : nom et numéro du programme, numéro de séance dans le cycle.
 
-## 0.35.9
+## V0.35.9
 - Indices personnels par catégorie, détail accessible depuis les statistiques.
 
-## 0.35.8
+## V0.35.8
 - Protection globale contre le zoom double tap, champs à 16px minimum.
 
-## 0.35.7
+## V0.35.7
 - Navigation ancrée en bas du viewport ; contenu défilant indépendant.
 
-## 0.35.6
+## V0.35.6
 - Onglet technique actif mis en évidence.
 
-## 0.35.5
+## V0.35.5
 - Santé : Mes graphiques remplace Mes courbes.
 
-## 0.35.4
+## V0.35.4
 - Menu configuration dédié, sauvegarde indépendante de Santé.
 
-## 0.35.3
+## V0.35.3
 - Navigation directe vers statistiques et santé ; sauvegarde dans le menu principal.
 
-## 0.35.2
+## V0.35.2
 - Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation.
 
-## 0.35.1
+## V0.35.1
 - Mode sombre permanent, contraste modéré adapté à la salle.
 
-## 0.35.0
+## V0.35.0
 - Stride : navigation et écrans principaux reconstruits, parcours guidé, console basse.
 
-## 0.34.0
+## V0.34.0
 - Refonte Studio : accueil inédit, progression hebdomadaire, commandes +/- et identité orange.
 
-## 0.33.3
+## V0.33.6
+- Journal : nom et numéro du programme, numéro de séance dans le cycle.
+
+## V0.33.5
+- Indices personnels par catégorie, détail accessible depuis les statistiques.
+
+## V0.33.4
+- Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation.
+
+## V0.33.3
 - Onglet Séance accessible sans entraînement actif : aperçu, durée et démarrage.
 
-## 0.33.2
+## V0.33.2
 - Préférence facultative de fréquence dans les objectifs, recommandation distincte du coach.
 
-## 0.33.1
+## V0.33.1
 - Fréquence 1 à 7, répartition musculaire et récupération active.
 
-## 0.33.0
+## V0.33.0
 - Objectifs guidés après création du profil, programme automatique avant accueil.
 
-# Démo 2
-- Base 0.32.1, identité Performance bleu nuit et cyan, commandes accessibles au pouce, stockage personnel indépendant.
+## V0.32.1
+- Exercices cardio et fonctionnels supplémentaires, chronomètres et rotation du matériel.
+
+## V0.32.0
+- 28 équipements et accessoires, 19 exercices supplémentaires, dépendances matériel/exercice.
+
+## V0.31.3
+- Correction du zoom double tap sur l’accueil iOS.
+
+## V0.31.2
+- Reprise des séances interrompues, conservation des séries et exclusion de la pause après archivage.
+
+## V0.31.1
+- Arrêt anticipé, bilan et historique partiel sans validation fictive.
+
+## V0.31.0
+- Catalogue Supabase partagé, file de synchronisation locale.
+
+## V0.30.0
+- Salles indépendantes des profils, choix à l’inscription, substitutions futures selon inventaire local.
+
+## V0.29.1
+- Vue programme compacte sur mobile.
+
+## V0.29.0
+- Objectifs liés au programme, fréquence ajustable, page programme et aperçu des séances.
+
+## V0.28.0
+- 31 exercices supplémentaires, statistiques musculaires, interprétation locale par règles, bilan de cycle.
+
+## V0.27.0
+- Chronos persistants, reprise après arrière-plan, repos réels et cardio 7/12 minutes.
+
+## V0.26.0
+- Méthodes Full Body, ciblé, haut/bas, PPL et endurance; séances alternées, trois exercices supplémentaires.
+
+## V0.25.0
+- Recommandation automatique de cycle, justification et réglage des disponibilités.
+
+## V0.24.0
+- Cycles de programmes, progression, bilan structuré et adaptation du volume expérimentale.
+
+## V0.23.3
+- Accueil et bienvenue compacts, défilement de secours sur très petits écrans.
+
+## V0.23.2
+- Écran de bienvenue sportif, création volontaire du premier profil et accès aux autres profils existants.
+
+## V0.23.1
+- Création explicite du premier profil, retrait automatique du profil technique vide, conservation des données existantes.
+
+## V0.23.0
+- Verrouillage facultatif WebAuthn expérimental, suppression de profil. Données locales non chiffrées.
+
+## V0.22.0
+- Sélecteur visuel de profils locaux et avatars personnalisés.
+
+## V0.21.0
+- Accueil compact, séance au premier plan, réglages profil et salle dans un menu dédié.
+
+## V0.20.4
+- Menu déroulant natif pour ajouter les objectifs complémentaires un par un.
+
+## V0.20.3
+- Cases à cocher pour les objectifs complémentaires sur iOS.
+- 16 catégories d’objectifs.
+
+## V0.20.2
+- Choix d’objectifs élargis et gestion des priorités complémentaires.
+- Entrée reconstituée d’après GitHub : [d284d8a](https://github.com/KamiKazzeV2/Coach-pessac/commit/d284d8a).
+
+## V0.20.1
+- Analyse expérimentale des objectifs avec WebLLM local et choix manuel de secours.
+- Inventaire par club avec statuts réversibles.
+- Profils et programmation adaptative expérimentale.
+
+## V0.20.0
+- Prototype de profils indépendants, objectifs et plans adaptatifs ; état individuel du matériel par salle et exclusions réversibles.
+- Prototype documenté d’après GitHub : [05afe45](https://github.com/KamiKazzeV2/Coach-pessac/commit/05afe45), [404e059](https://github.com/KamiKazzeV2/Coach-pessac/commit/404e059).
+
+## V0.19.1 — 2026-12-05
+- Jour de la semaine et horaires de début et fin dans l’historique.
+
+# Historique des versions — Démo
+
+## V0.19.0 — 2026-12-05
+- Historique des séances en liste, détail par exercice et séries validées.
+
+## V0.18.0 — 2026-12-04
+- Fiches techniques détaillées pour les 12 exercices, onglets installation, mouvement, erreurs et texte agrandi.
+
+## V0.17.0 — 2026-12-04
+- Trois actions distinctes : reporter, machine occupée, abandonner. Reprise des séries restantes et rappel échauffement après longue interruption.
+
+## V0.16.1 — 2026-12-04
+- Chronomètre centré et format MM:SS.
+- Report et passage des exercices après des séries déjà réalisées, reprise des séries restantes.
+
+## V0.16.0 — 2026-12-04
+- Harmonisation des sous-pages, récupération, fin de séance, technique, réglages, alternatives, graphiques, photos et sauvegarde.
+
+## V0.15.0 — 2026-12-04
+- Visionneuse plein écran des machines.
+- Harmonisation graphique globale sans changement de disposition des séances.
+
+## V0.14.0 — 2026-12-04
+- Historique santé en liste chronologique par indicateur, modification et suppression individuelle.
+
+## V0.13.0 — 2026-12-04
+- Tableau de bord santé en cartes compactes, couleurs et formes adoucies.
+
+## V0.12.0 — 2026-12-04
+- Accueil compact et mensurations sur lignes avec saisie à droite.
+- Cartes santé colorées avec pictogrammes.
+
+## V0.11.1 — 2026-12-04
+- Saisie santé compacte, navigation et actions fixes.
+- Correction des attributs de boutons.
+
+## V0.11.0 — 2026-12-04
+- Pagination des historiques et photos, sélection des graphiques.
+
+## V0.10.0 — 2026-12-04
+- Ajout des tours de taille, hanches/fesses, cuisse et mollet.
+- Repères de mesure et formulaire en trois étapes.
+- Conservation du tour de ventre historique.
+
+## V0.9.0 — 2026-12-04
+- Historique daté des mesures de santé, modification et suppression.
+- Courbes par indicateur et comparaison initiale/actuelle.
+- Confirmation des doublons journaliers.
+- Actions de sauvegarde et restauration renommées.
+- Photos de référence des machines (sources externes, affichage à vérifier).
+- Version affichée et identifiée dans les métadonnées et les sauvegardes.
+
+Convention : MAJEUR.MINEUR.CORRECTIF. Première version officielle : 1.0.0 après validation.
+
+## Avant les versions numérotées
+- Les premiers prototypes étaient des fichiers HTML de coaching : séances, séries, répétitions, charges et chronomètre. Une version de démonstration a été séparée afin de tester sans modifier l’historique d’entraînement.
+- La démo interactive a ensuite été [publiée séparément sur GitHub](https://github.com/KamiKazzeV2/Coach-pessac/commit/0e3a996), puis adaptée à l’installation sur iPhone et à une utilisation en salle. Les premiers commits documentent notamment les charges mémorisées, le chronomètre, la présentation des séries et les réglages par machine.
+- Les noms de prototypes utilisés dans les échanges ne sont pas assimilés à une première version officielle de STRIDE.
