@@ -1,3 +1,8 @@
+## V0.44.6
+- Inventaire Maison : 44 équipements, 5 catégories, charges/résistances/dimensions sélectionnables et valeurs libres.
+- Conservation de l’inventaire existant ; choix rapide des charges en séance et extension des exercices classiques compatibles.
+- Tous les nouveaux équipements n’ont pas encore de mouvements associés. Test iPhone à effectuer.
+
 ## V0.44.5
 - Recherche YouTube centralisée via Supabase, clé secrète côté serveur.
 - Cache partagé et plafond de 100 recherches quotidiennes, protection contre les rafales.
