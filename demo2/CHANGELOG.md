@@ -1,3 +1,6 @@
+## V0.44.11
+- Inventaire : suppression de la coche et graisse de texte identique dans les deux états pour éviter le déplacement des boutons. Couleurs du profil conservées.
+
 ## V0.44.10
 - Sélections de poids, résistances et dimensions : fond plein aux couleurs du profil, texte contrasté et coche visible. Correction de la priorité CSS des thèmes. Aucun changement de données.
 
