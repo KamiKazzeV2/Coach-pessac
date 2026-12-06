@@ -1,0 +1,12 @@
+{
+  "id": "dead",
+  "revision": 2,
+  "avatar": "male-green",
+  "notes": "Dead Bug V7. D’abord bras droit et jambe gauche (anatomie), retour neutre, puis bras gauche et jambe droite. Membres non actifs immobiles; bassin et thorax sur calque fixe.",
+  "width": 416,
+  "height": 416,
+  "frameCount": 32,
+  "durationMs": 4000,
+  "sizeBytes": 94738,
+  "sha256": "a14832521dbe87514f456cfdc6e56356dc452ff6a318cb39c70fb61e42126f20"
+}
