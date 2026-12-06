@@ -37,6 +37,20 @@
       "hash": "f4626c3a4c9a232fd8ff81b5ce56b3f267937129b66c72acfa28b32dd3dacca6",
       "href": "./assets/wallpress-r1.json",
       "note": "Développé de ballon sans lancer, vue de face fixe. À contrôler : appuis, trajectoire verticale du ballon et maintien du buste."
+    },
+    {
+      "id": "curl",
+      "revision": 1,
+      "hash": "3e64f6f76be4ee2ed0a83b797dd374e092dc4868ffec02d92620d5c81c8f7516",
+      "href": "./assets/curl-r1.json",
+      "note": "Curl biceps à la machine, avec levier et charge mobiles. À contrôler : axe du coude, appui du bras, prise et amplitude."
+    },
+    {
+      "id": "dead",
+      "revision": 1,
+      "hash": "186f958d11d5cbf8a6c1727d94e29626ec693b8d764c1c68e267796d0288d86b",
+      "href": "./assets/dead-r1.json",
+      "note": "Dead Bug bilatéral au sol. À contrôler : alternance bras-jambe opposés et stabilité du bassin."
     }
   ]
 }
