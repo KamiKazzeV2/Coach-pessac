@@ -51,6 +51,20 @@
       "hash": "186f958d11d5cbf8a6c1727d94e29626ec693b8d764c1c68e267796d0288d86b",
       "href": "./assets/dead-r1.json",
       "note": "Dead Bug bilatéral au sol. À contrôler : alternance bras-jambe opposés et stabilité du bassin."
+    },
+    {
+      "id": "ham",
+      "revision": 1,
+      "hash": "b99f6f2e0e7396c9b7a7cfdf25fd4d8e2b6844d9b0b625355dc775d96983b1cf",
+      "href": "./assets/ham-r1.json",
+      "note": "Leg curl assis, rouleau derrière les chevilles. À contrôler : axe du genou, appui du dossier, trajectoire du levier et amplitude."
+    },
+    {
+      "id": "strideCorePlay-1",
+      "revision": 1,
+      "hash": "3350901e8dfa62598690900a12a248bbf919f92fd875ad4ab5628fa4c34d611a",
+      "href": "./assets/strideCorePlay-1-r1.json",
+      "note": "Pont fessier du circuit gainage, rythme lent et amplitude modérée. À contrôler : stabilité des appuis et bassin sans cambrure."
     }
   ]
 }
