@@ -97,7 +97,12 @@
     frame.addEventListener('load', () => {
       // The dedicated tester is same-origin. A 404 or a blank offline response may still fire "load".
       try {
-        message.hidden = !frame.contentDocument || !!frame.contentDocument.getElementById('progress');
+        const embedded = frame.contentDocument;
+        const hasTester = !!embedded?.getElementById('progress');
+        message.hidden = !embedded || hasTester;
+        // A gesture policy stops at the frame boundary. Apply it only to this borrowed
+        // instance of the same-origin tester; the full-size standalone gallery is unchanged.
+        if (hasTester) embedded.documentElement.style.touchAction = 'manipulation';
       } catch {
         // The direct link remains usable when the browser restricts frame introspection.
         message.hidden = true;

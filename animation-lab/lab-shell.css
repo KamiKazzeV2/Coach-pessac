@@ -1,3 +1,8 @@
+/* Disable accidental double-tap zoom, but keep scrolling and pinch-to-zoom. */
+html {
+  touch-action: manipulation;
+}
+
 .lab-module-tabs {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
