@@ -1,3 +1,7 @@
+## V0.44.12
+- Nouvelle icône STRIDE Démo : les deux avatars manga recadrés et « DÉMO » sous STRIDE.
+- Devise « Un pas de plus, à chaque séance. » affichée sur l’accueil. Aucun changement de données ou de logique de séance.
+
 ## V0.44.11
 - Inventaire : suppression de la coche et graisse de texte identique dans les deux états pour éviter le déplacement des boutons. Couleurs du profil conservées.
 
