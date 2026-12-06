@@ -1,6 +1,14 @@
 {
-  "currentVersion": "0.44.15",
+  "currentVersion": "0.44.16",
   "entries": [
+    {
+      "version": "0.44.16",
+      "displayVersion": "0.44.16",
+      "summary": [
+        "Le nom STRIDE apparaît dans les titres de l’historique et les noms des fichiers de sauvegarde.",
+        "Les sauvegardes précédentes, profils et séances restent compatibles."
+      ]
+    },
     {
       "version": "0.44.15",
       "displayVersion": "0.44.15",
@@ -14,7 +22,7 @@
       "version": "0.44.14",
       "displayVersion": "0.44.14",
       "summary": [
-        "Ajout des premières démos Coach Pessac V1 à V9 dans À propos, avec le passage de V9 à V0.9.0."
+        "Ajout des premières démos V1 à V9 dans À propos, avec le passage de V9 à V0.9.0."
       ]
     },
     {
@@ -936,7 +944,7 @@
       "version": "0.1.0",
       "displayVersion": "0.1",
       "summary": [
-        "Premier prototype HTML Coach Pessac : séance guidée, séries, répétitions, charges et chronomètres.",
+        "Premier prototype HTML : séance guidée, séries, répétitions, charges et chronomètres.",
         "Séparation d’une démo de test et de l’usage réel, avec historique indépendant et récupérations raccourcies dans la démo."
       ]
     }

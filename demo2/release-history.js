@@ -74,8 +74,8 @@
   function chapter(entry) {
     const minor=parts(entry)[1];
     if(minor<10)return 'Les premières démos';
-    if(minor<35)return 'Coach Pessac prend forme';
-    if(minor<43)return 'STRIDE prend le relais';
+    if(minor<35)return 'Les fondations de STRIDE';
+    if(minor<43)return 'STRIDE se précise';
     return 'En route vers la V1';
   }
   function card(entry, open=false, current=false) {

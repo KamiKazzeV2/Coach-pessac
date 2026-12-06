@@ -4,13 +4,17 @@ Pour se repérer, les premières démos V1 à V9 sont présentées ici comme V0.
 
 Sources : [journal de la première Démo](https://github.com/KamiKazzeV2/Coach-pessac/blob/b6145048b51904b4c1290329088f0bedc52f883d/demo/CHANGELOG.md) et [journal de la Démo 2 avant consolidation](https://github.com/KamiKazzeV2/Coach-pessac/blob/b6145048b51904b4c1290329088f0bedc52f883d/demo2/CHANGELOG.md). Les entrées reconstituées sont liées aux commits correspondants.
 
+## V0.44.16
+- Le nom STRIDE apparaît dans les titres de l’historique et les noms des fichiers de sauvegarde.
+- Les sauvegardes précédentes, profils et séances restent compatibles.
+
 ## V0.44.15
 - Historique unifié de V0.1 à V0.44.14, sans doublon pour V0.9 et V0.9.0.
 - Frise par chapitres, filtres par version ou mot-clé, ordre chronologique réversible et davantage de détails accessibles à la demande.
 - Accueil et bienvenue au nom de STRIDE ; devise « Un pas de plus, à chaque séance. » affichée dès le premier écran.
 
 ## V0.44.14
-- Ajout des premières démos Coach Pessac V1 à V9 dans À propos, avec le passage de V9 à V0.9.0.
+- Ajout des premières démos V1 à V9 dans À propos, avec le passage de V9 à V0.9.0.
 
 ## V0.44.13
 - Historique des versions accessible depuis À propos, avec les nouveautés de la version actuelle en premier.
@@ -455,5 +459,5 @@ Convention : MAJEUR.MINEUR.CORRECTIF. Première version officielle : 1.0.0 aprè
 - Prototype HTML enrichi : navigation, guidage de séance, historique, graphiques et statistiques, mesures et sauvegardes JSON. Le fonctionnement complet sur iPhone n’est pas encore vérifié.
 
 ## V0.1
-- Premier prototype HTML Coach Pessac : séance guidée, séries, répétitions, charges et chronomètres.
+- Premier prototype HTML : séance guidée, séries, répétitions, charges et chronomètres.
 - Séparation d’une démo de test et de l’usage réel, avec historique indépendant et récupérations raccourcies dans la démo.
