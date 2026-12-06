@@ -1,21 +1,33 @@
 {
-  "currentVersion": "0.44.14",
+  "currentVersion": "0.44.15",
   "entries": [
     {
+      "version": "0.44.15",
+      "displayVersion": "0.44.15",
+      "summary": [
+        "Historique unifié de V0.1 à V0.44.14, sans doublon pour V0.9 et V0.9.0.",
+        "Frise par chapitres, filtres par version ou mot-clé, ordre chronologique réversible et davantage de détails accessibles à la demande.",
+        "Accueil et bienvenue au nom de STRIDE ; devise « Un pas de plus, à chaque séance. » affichée dès le premier écran."
+      ]
+    },
+    {
       "version": "0.44.14",
+      "displayVersion": "0.44.14",
       "summary": [
         "Ajout des premières démos Coach Pessac V1 à V9 dans À propos, avec le passage de V9 à V0.9.0."
       ]
     },
     {
       "version": "0.44.13",
+      "displayVersion": "0.44.13",
       "summary": [
         "Historique des versions accessible depuis À propos, avec les nouveautés de la version actuelle en premier.",
-        "Réunion des deux anciens journaux et ajout des entrées retrouvées dans GitHub. Les prototypes non numérotés restent signalés séparément."
+        "Réunion des deux anciens journaux et ajout des entrées retrouvées dans GitHub. Les premiers prototypes étaient alors signalés séparément."
       ]
     },
     {
       "version": "0.44.12",
+      "displayVersion": "0.44.12",
       "summary": [
         "Nouvelle icône STRIDE Démo : les deux avatars manga recadrés et « DÉMO » sous STRIDE.",
         "Devise « Un pas de plus, à chaque séance. » affichée sur l’accueil. Aucun changement de données ou de logique de séance."
@@ -23,18 +35,21 @@
     },
     {
       "version": "0.44.11",
+      "displayVersion": "0.44.11",
       "summary": [
         "Inventaire : suppression de la coche et graisse de texte identique dans les deux états pour éviter le déplacement des boutons. Couleurs du profil conservées."
       ]
     },
     {
       "version": "0.44.10",
+      "displayVersion": "0.44.10",
       "summary": [
         "Sélections de poids, résistances et dimensions : fond plein aux couleurs du profil, texte contrasté et coche visible. Correction de la priorité CSS des thèmes. Aucun changement de données."
       ]
     },
     {
       "version": "0.44.9",
+      "displayVersion": "0.44.9",
       "summary": [
         "Première sélection de Maison : ouverture de l’inventaire lors de la création du profil, de la confirmation ou du changement de lieu, sans étape pour les clubs.",
         "Inventaire vide accepté, report possible sans bloquer la séance, modification ultérieure et inventaires existants conservés.",
@@ -43,6 +58,7 @@
     },
     {
       "version": "0.44.8",
+      "displayVersion": "0.44.8",
       "summary": [
         "Ajout, modification, suppression de matériel personnalisé, par profil local uniquement.",
         "Association facultative avec un type connu et charges disponibles ; prise en compte dans les exercices compatibles et le filtrage des vidéos.",
@@ -51,6 +67,7 @@
     },
     {
       "version": "0.44.7",
+      "displayVersion": "0.44.7",
       "summary": [
         "Inventaire Maison stocké dans le profil local et inclus dans ses sauvegardes. Aucun partage avec Supabase ni avec les autres profils.",
         "Migration de l’inventaire historique pour un appareil à profil unique ; récupération explicite si plusieurs profils.",
@@ -59,6 +76,7 @@
     },
     {
       "version": "0.44.6",
+      "displayVersion": "0.44.6",
       "summary": [
         "Inventaire Maison : 44 équipements, 5 catégories, charges/résistances/dimensions sélectionnables et valeurs libres.",
         "Conservation de l’inventaire existant ; choix rapide des charges en séance et extension des exercices classiques compatibles.",
@@ -67,6 +85,7 @@
     },
     {
       "version": "0.44.5",
+      "displayVersion": "0.44.5",
       "summary": [
         "Recherche YouTube centralisée via Supabase, clé secrète côté serveur.",
         "Cache partagé et plafond de 100 recherches quotidiennes, protection contre les rafales.",
@@ -76,6 +95,7 @@
     },
     {
       "version": "0.44.4",
+      "displayVersion": "0.44.4",
       "summary": [
         "Nouvelle icône sportive pour l’ajout de la Démo sur iPhone et son installation comme application web."
       ],
@@ -83,6 +103,7 @@
     },
     {
       "version": "0.44.3",
+      "displayVersion": "0.44.3",
       "summary": [
         "Séances classiques adaptées aux jeunes sportifs dès 10 ans, sans validation parentale systématique, catalogue initial enrichi et rotation renforcée.",
         "Priorité aux créateurs francophones connus et aux disciplines déjà pratiquées.",
@@ -93,6 +114,7 @@
     },
     {
       "version": "0.44.2",
+      "displayVersion": "0.44.2",
       "summary": [
         "Enrichissement du catalogue de séances guidées : corde à sauter, boxe, Pilates et activités sportives plus variées pour les jeunes."
       ],
@@ -100,6 +122,7 @@
     },
     {
       "version": "0.44.1",
+      "displayVersion": "0.44.1",
       "summary": [
         "Lecteur YouTube intégré avec aperçu ; propositions vidéo pour adultes classées selon les objectifs du profil."
       ],
@@ -107,6 +130,7 @@
     },
     {
       "version": "0.44.0",
+      "displayVersion": "0.44.0",
       "summary": [
         "Écran d’entraînement ajusté à la hauteur disponible pour enlever le défilement vertical superflu."
       ],
@@ -114,6 +138,7 @@
     },
     {
       "version": "0.43.9",
+      "displayVersion": "0.43.9",
       "summary": [
         "Nombre de séries et de répétitions agrandi dans l’écran d’exercice."
       ],
@@ -121,6 +146,7 @@
     },
     {
       "version": "0.43.8",
+      "displayVersion": "0.43.8",
       "summary": [
         "Les adultes peuvent dépasser certaines recommandations de séries après confirmation explicite ; les garde-fous restent applicables."
       ],
@@ -128,6 +154,7 @@
     },
     {
       "version": "0.43.7",
+      "displayVersion": "0.43.7",
       "summary": [
         "Reprise d’une séance inachevée dans une autre salle, avec suivi du lieu dans l’historique."
       ],
@@ -135,6 +162,7 @@
     },
     {
       "version": "0.43.6",
+      "displayVersion": "0.43.6",
       "summary": [
         "Un appareil occupé peut être retenté après un exercice intermédiaire, sans boucle de report."
       ],
@@ -142,6 +170,7 @@
     },
     {
       "version": "0.43.5",
+      "displayVersion": "0.43.5",
       "summary": [
         "Accès rapide aux actions d’exercice et au signalement d’un appareil depuis la séance."
       ],
@@ -149,6 +178,7 @@
     },
     {
       "version": "0.43.4",
+      "displayVersion": "0.43.4",
       "summary": [
         "La récupération conseillée laisse le choix à l’utilisateur ; une option de renforcement limitée reste accessible lorsque les garde-fous le permettent."
       ],
@@ -156,6 +186,7 @@
     },
     {
       "version": "0.43.3",
+      "displayVersion": "0.43.3",
       "summary": [
         "Bouton « Passer ou adapter l’exercice » sous la validation : accès direct aux options de report, remplacement ou signalement."
       ],
@@ -163,6 +194,7 @@
     },
     {
       "version": "0.43.2",
+      "displayVersion": "0.43.2",
       "summary": [
         "Carrousel des illustrations mieux ajusté sur mobile ; balayage en plein écran, indicateurs et conservation de l’image sélectionnée en fermant."
       ],
@@ -170,6 +202,7 @@
     },
     {
       "version": "0.43.1",
+      "displayVersion": "0.43.1",
       "summary": [
         "Nombre de séries adapté aux objectifs, à l’historique, à la charge hebdomadaire et au temps disponible ; ajustements manuels encadrés."
       ],
@@ -177,6 +210,7 @@
     },
     {
       "version": "0.43.0",
+      "displayVersion": "0.43.0",
       "summary": [
         "Intégration du catalogue mannequin accepté dans les fiches des exercices et du carrousel de balayage."
       ],
@@ -184,6 +218,7 @@
     },
     {
       "version": "0.42.5",
+      "displayVersion": "0.42.5",
       "summary": [
         "Bibliothèque : 94/94 exercices statiques associés à des références visuelles (93 directes, cardio composite), contre 35/94 auparavant. Vignettes et panneaux complémentaires pour les circuits, crédit et licence lorsque renseignés.",
         "Intégration dans la démo à la demande de l'utilisateur. Couverture statique et syntaxe contrôlées ; chargement réel, précision de tous les visuels, droits des sources externes et rendu Safari/iPhone encore à vérifier. Pas de modification des profils, des salles, du moteur ni de Supabase.",
@@ -192,6 +227,7 @@
     },
     {
       "version": "0.42.4",
+      "displayVersion": "0.42.4",
       "summary": [
         "Noms d’affichage de salles partagés, sélection tenant compte des salles archivées et masquage local réversible."
       ],
@@ -199,6 +235,7 @@
     },
     {
       "version": "0.42.3",
+      "displayVersion": "0.42.3",
       "summary": [
         "Confirmation explicite de la salle pour les anciens profils avant la prochaine séance."
       ],
@@ -206,6 +243,7 @@
     },
     {
       "version": "0.42.2",
+      "displayVersion": "0.42.2",
       "summary": [
         "Salle choisie conservée ; retour des visuels de tirage vertical et de Pallof ; sécurisation de la navigation technique."
       ],
@@ -213,6 +251,7 @@
     },
     {
       "version": "0.42.1",
+      "displayVersion": "0.42.1",
       "summary": [
         "Choix explicite de la salle, nommage uniforme des nouvelles salles, aperçu d’exercice et priorisation des visuels de référence."
       ],
@@ -220,6 +259,7 @@
     },
     {
       "version": "0.42.0",
+      "displayVersion": "0.42.0",
       "summary": [
         "Sélecteur d’avatars validé, objectifs demandés à la création du profil et renouvellement du cycle."
       ],
@@ -227,6 +267,7 @@
     },
     {
       "version": "0.41.6",
+      "displayVersion": "0.41.6",
       "summary": [
         "Noms définitifs des énergies et lien vers la galerie d’avatars indépendante."
       ],
@@ -234,6 +275,7 @@
     },
     {
       "version": "0.41.5",
+      "displayVersion": "0.41.5",
       "summary": [
         "Sept palettes distinctes, avatars sélectionnables et correction du focus automatique dans le choix du profil."
       ],
@@ -241,6 +283,7 @@
     },
     {
       "version": "0.41.4",
+      "displayVersion": "0.41.4",
       "summary": [
         "Ajout de références vidéo pour la corde et le cardio-boxing ; actions de reprise de séance harmonisées."
       ],
@@ -248,6 +291,7 @@
     },
     {
       "version": "0.41.3",
+      "displayVersion": "0.41.3",
       "summary": [
         "Reprise des séances inachevées et circuits actifs plus adaptés au niveau des jeunes sportifs."
       ],
@@ -255,6 +299,7 @@
     },
     {
       "version": "0.41.2",
+      "displayVersion": "0.41.2",
       "summary": [
         "Ajustements des garde-fous pour les entraînements à domicile et des références vidéo."
       ],
@@ -262,6 +307,7 @@
     },
     {
       "version": "0.41.1",
+      "displayVersion": "0.41.1",
       "summary": [
         "Parcours d’accueil pour les jeunes, réglages d’autorisation, adaptation liée au sommeil et durées mieux calculées."
       ],
@@ -269,6 +315,7 @@
     },
     {
       "version": "0.41.0",
+      "displayVersion": "0.41.0",
       "summary": [
         "Matériel de la salle Maison réservé au profil, coaching junior, premières séances guidées en vidéo et menu recentré."
       ],
@@ -276,12 +323,14 @@
     },
     {
       "version": "0.40.1",
+      "displayVersion": "0.40.1",
       "summary": [
         "Accueil : photo de profil affichée dans un bouton circulaire de taille fixe, centrée et recadrée sans déformation ; débordement masqué. Aucun changement de la photo enregistrée ni de l’écran de profils. Syntaxe et règles CSS vérifiées dans le code ; rendu Safari/iPhone à vérifier."
       ]
     },
     {
       "version": "0.40.0",
+      "displayVersion": "0.40.0",
       "summary": [
         "Accueil : lancement direct de la séance, sans questionnaire sommeil obligatoire ni confirmation des simples adaptations du coach. Le bilan sommeil/récupération reste accessible volontairement dans Santé ; les restrictions médicales et la confirmation initiale par profil restent actives.",
         "Une mauvaise récupération autodéclarée réduit la dose sans exclure systématiquement tous les muscles récemment sollicités. Les alertes justifiées restent bloquantes. En cas de renforcement réellement indisponible, motif explicite et proposition de récupération douce si compatible ; cette activité est journalisée sans valider la séance du programme.",
@@ -291,6 +340,7 @@
     },
     {
       "version": "0.39.2",
+      "displayVersion": "0.39.2",
       "summary": [
         "Journal : distinction entre exercices terminés (vert), partiels (orange), non réalisés/annulés (rouge) et anciennes données non vérifiables (gris). Affichage de la durée réelle et prévue, des séries réellement validées et prescrites, des motifs, des substitutions et des exercices retirés ou non atteints. Conservation des durées de cardio interrompues et du plan initial. Les anciennes séances sont interprétées à partir des données disponibles, sans inventer les motifs manquants.",
         "Tests : 13 assertions ciblées reproductibles via `node demo2/tests/journal-regression.cjs` ; banc du coach : 77 assertions et 142 848 configurations, sans régression sur le premier correctif. Aucun essai visuel Safari/iPhone effectué."
@@ -298,6 +348,7 @@
     },
     {
       "version": "0.39.1",
+      "displayVersion": "0.39.1",
       "summary": [
         "Confirmation initiale de l’état avant reprise mémorisée dans chaque profil après acceptation explicite. Plus de confirmation répétitive à chaque séance ; modification possible dans Objectifs. Annulation sans changement, suspension médicale et contrôles de récupération conservés.",
         "Tests : 5 assertions sur la confirmation (première acceptation, répétition, suspension, état déjà renseigné, annulation) ; 77 assertions et 142 848 configurations du banc existant exécutées sans régression. Test iPhone non exécuté."
@@ -305,6 +356,7 @@
     },
     {
       "version": "0.39.0",
+      "displayVersion": "0.39.0",
       "summary": [
         "Bilan quotidien facultatif du sommeil, de la qualité du sommeil, du stress, de l’énergie et des courbatures ; modulation conservatrice de la prescription ; suspension en présence de symptômes inhabituels, sans diagnostic.",
         "Date d’épreuve facultative : charge de salle allégée à l’approche et après l’épreuve, pas de séance prescrite le jour de l’épreuve. Il ne s’agit pas d’un plan technique ou d’une garantie de préparation à une compétition.",
@@ -320,6 +372,7 @@
     },
     {
       "version": "0.38.0",
+      "displayVersion": "0.38.0",
       "summary": [
         "Phases du cycle (adaptation, consolidation, progression selon les résultats, bilan), jusqu’à 12 semaines en réglage manuel. Progression des séries conditionnée à deux séances bien tolérées, progression cardio propre à l’activité et au cycle.",
         "Préparation physique orientée course, vélo/VTT, raquette, sports collectifs : choix explicite de la discipline en cas de plusieurs sports ; exercices adaptés au catalogue ; fréquence sportive extérieure et journal local (date, durée, effort) pris en compte pour moduler la récupération. Le journal externe ne valide pas de séance STRIDE.",
@@ -332,6 +385,7 @@
     },
     {
       "version": "0.37.1",
+      "displayVersion": "0.37.1",
       "summary": [
         "Audit du coach : volume indirect estimé, récupération 48 h, progression prudente, restrictions manuelles, exclusion des mouvements douloureux, refus des séances vides, chronomètre et validation des séances partielles, prévention du double comptage, aperçu des prescriptions, cardio orienté course/vélo, corrections de synchronisation.",
         "Contrôles sur code enregistré : 107 520 cas synthétiques (73 020 acceptés, 34 500 refusés), 21 assertions ciblées, 12 assertions de cycle de séance simulé, syntaxe JavaScript. Pas de validation clinique ni de test Safari iPhone."
@@ -339,6 +393,7 @@
     },
     {
       "version": "0.37.0",
+      "displayVersion": "0.37.0",
       "summary": [
         "Moteur de coaching fondé sur les objectifs pondérés, répartition hebdomadaire, doses par exercice, budget de durée, volume glissant, récupération et équivalences biomécaniques. Analyse locale multi-objectifs. 21 504 cas synthétiques contrôlés (catalogue complet, historique vide).",
         "Références : ACSM 2026 doi:10.1249/MSS.0000000000003897 ; split/full body doi:10.1519/JSC.0000000000004774 ; IUSCA doi:10.47206/ijsc.v1i1.81 ; entraînement concurrent doi:10.1007/s40279-021-01587-7. Seuils conservateurs propres à STRIDE, non validés cliniquement."
@@ -346,18 +401,21 @@
     },
     {
       "version": "0.36.1",
+      "displayVersion": "0.36.1",
       "summary": [
         "Répartition hebdomadaire selon les objectifs principaux et complémentaires, séances haut/bas ciblées et intitulés explicites."
       ]
     },
     {
       "version": "0.36.0",
+      "displayVersion": "0.36.0",
       "summary": [
         "Thèmes par profil, personnages manga Émeraude et Améthyste, progression rectangulaire et animation après séance complète."
       ]
     },
     {
       "version": "0.35.14",
+      "displayVersion": "0.35.14",
       "summary": [
         "Thèmes et apparence personnalisables par profil."
       ],
@@ -365,264 +423,308 @@
     },
     {
       "version": "0.35.13",
+      "displayVersion": "0.35.13",
       "summary": [
         "Accueil : carte programme plus graphique et compacte."
       ]
     },
     {
       "version": "0.35.12",
+      "displayVersion": "0.35.12",
       "summary": [
         "Accueil : accès au programme explicite, semaine et prochaine séance."
       ]
     },
     {
       "version": "0.35.11",
+      "displayVersion": "0.35.11",
       "summary": [
         "Journal compact regroupé par programme et date, sections dépliables."
       ]
     },
     {
       "version": "0.35.10",
+      "displayVersion": "0.35.10",
       "summary": [
         "Journal : nom et numéro du programme, numéro de séance dans le cycle."
       ]
     },
     {
       "version": "0.35.9",
+      "displayVersion": "0.35.9",
       "summary": [
         "Indices personnels par catégorie, détail accessible depuis les statistiques."
       ]
     },
     {
       "version": "0.35.8",
+      "displayVersion": "0.35.8",
       "summary": [
         "Protection globale contre le zoom double tap, champs à 16px minimum."
       ]
     },
     {
       "version": "0.35.7",
+      "displayVersion": "0.35.7",
       "summary": [
         "Navigation ancrée en bas du viewport ; contenu défilant indépendant."
       ]
     },
     {
       "version": "0.35.6",
+      "displayVersion": "0.35.6",
       "summary": [
         "Onglet technique actif mis en évidence."
       ]
     },
     {
       "version": "0.35.5",
+      "displayVersion": "0.35.5",
       "summary": [
         "Santé : Mes graphiques remplace Mes courbes."
       ]
     },
     {
       "version": "0.35.4",
+      "displayVersion": "0.35.4",
       "summary": [
         "Menu configuration dédié, sauvegarde indépendante de Santé."
       ]
     },
     {
       "version": "0.35.3",
+      "displayVersion": "0.35.3",
       "summary": [
         "Navigation directe vers statistiques et santé ; sauvegarde dans le menu principal."
       ]
     },
     {
       "version": "0.35.2",
+      "displayVersion": "0.35.2",
       "summary": [
         "Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation."
       ]
     },
     {
       "version": "0.35.1",
+      "displayVersion": "0.35.1",
       "summary": [
         "Mode sombre permanent, contraste modéré adapté à la salle."
       ]
     },
     {
       "version": "0.35.0",
+      "displayVersion": "0.35.0",
       "summary": [
         "Stride : navigation et écrans principaux reconstruits, parcours guidé, console basse."
       ]
     },
     {
       "version": "0.34.0",
+      "displayVersion": "0.34.0",
       "summary": [
         "Refonte Studio : accueil inédit, progression hebdomadaire, commandes +/- et identité orange."
       ]
     },
     {
       "version": "0.33.6",
+      "displayVersion": "0.33.6",
       "summary": [
         "Journal : nom et numéro du programme, numéro de séance dans le cycle."
       ]
     },
     {
       "version": "0.33.5",
+      "displayVersion": "0.33.5",
       "summary": [
         "Indices personnels par catégorie, détail accessible depuis les statistiques."
       ]
     },
     {
       "version": "0.33.4",
+      "displayVersion": "0.33.4",
       "summary": [
         "Historique : statuts terminé, partiel, annulé ; conservation des séances sans validation."
       ]
     },
     {
       "version": "0.33.3",
+      "displayVersion": "0.33.3",
       "summary": [
         "Onglet Séance accessible sans entraînement actif : aperçu, durée et démarrage."
       ]
     },
     {
       "version": "0.33.2",
+      "displayVersion": "0.33.2",
       "summary": [
         "Préférence facultative de fréquence dans les objectifs, recommandation distincte du coach."
       ]
     },
     {
       "version": "0.33.1",
+      "displayVersion": "0.33.1",
       "summary": [
         "Fréquence 1 à 7, répartition musculaire et récupération active."
       ]
     },
     {
       "version": "0.33.0",
+      "displayVersion": "0.33.0",
       "summary": [
         "Objectifs guidés après création du profil, programme automatique avant accueil."
       ]
     },
     {
       "version": "0.32.1",
+      "displayVersion": "0.32.1",
       "summary": [
         "Exercices cardio et fonctionnels supplémentaires, chronomètres et rotation du matériel."
       ]
     },
     {
       "version": "0.32.0",
+      "displayVersion": "0.32.0",
       "summary": [
         "28 équipements et accessoires, 19 exercices supplémentaires, dépendances matériel/exercice."
       ]
     },
     {
       "version": "0.31.3",
+      "displayVersion": "0.31.3",
       "summary": [
         "Correction du zoom double tap sur l’accueil iOS."
       ]
     },
     {
       "version": "0.31.2",
+      "displayVersion": "0.31.2",
       "summary": [
         "Reprise des séances interrompues, conservation des séries et exclusion de la pause après archivage."
       ]
     },
     {
       "version": "0.31.1",
+      "displayVersion": "0.31.1",
       "summary": [
         "Arrêt anticipé, bilan et historique partiel sans validation fictive."
       ]
     },
     {
       "version": "0.31.0",
+      "displayVersion": "0.31.0",
       "summary": [
         "Catalogue Supabase partagé, file de synchronisation locale."
       ]
     },
     {
       "version": "0.30.0",
+      "displayVersion": "0.30.0",
       "summary": [
         "Salles indépendantes des profils, choix à l’inscription, substitutions futures selon inventaire local."
       ]
     },
     {
       "version": "0.29.1",
+      "displayVersion": "0.29.1",
       "summary": [
         "Vue programme compacte sur mobile."
       ]
     },
     {
       "version": "0.29.0",
+      "displayVersion": "0.29.0",
       "summary": [
         "Objectifs liés au programme, fréquence ajustable, page programme et aperçu des séances."
       ]
     },
     {
       "version": "0.28.0",
+      "displayVersion": "0.28.0",
       "summary": [
         "31 exercices supplémentaires, statistiques musculaires, interprétation locale par règles, bilan de cycle."
       ]
     },
     {
       "version": "0.27.0",
+      "displayVersion": "0.27.0",
       "summary": [
         "Chronos persistants, reprise après arrière-plan, repos réels et cardio 7/12 minutes."
       ]
     },
     {
       "version": "0.26.0",
+      "displayVersion": "0.26.0",
       "summary": [
         "Méthodes Full Body, ciblé, haut/bas, PPL et endurance; séances alternées, trois exercices supplémentaires."
       ]
     },
     {
       "version": "0.25.0",
+      "displayVersion": "0.25.0",
       "summary": [
         "Recommandation automatique de cycle, justification et réglage des disponibilités."
       ]
     },
     {
       "version": "0.24.0",
+      "displayVersion": "0.24.0",
       "summary": [
         "Cycles de programmes, progression, bilan structuré et adaptation du volume expérimentale."
       ]
     },
     {
       "version": "0.23.3",
+      "displayVersion": "0.23.3",
       "summary": [
         "Accueil et bienvenue compacts, défilement de secours sur très petits écrans."
       ]
     },
     {
       "version": "0.23.2",
+      "displayVersion": "0.23.2",
       "summary": [
         "Écran de bienvenue sportif, création volontaire du premier profil et accès aux autres profils existants."
       ]
     },
     {
       "version": "0.23.1",
+      "displayVersion": "0.23.1",
       "summary": [
         "Création explicite du premier profil, retrait automatique du profil technique vide, conservation des données existantes."
       ]
     },
     {
       "version": "0.23.0",
+      "displayVersion": "0.23.0",
       "summary": [
         "Verrouillage facultatif WebAuthn expérimental, suppression de profil. Données locales non chiffrées."
       ]
     },
     {
       "version": "0.22.0",
+      "displayVersion": "0.22.0",
       "summary": [
         "Sélecteur visuel de profils locaux et avatars personnalisés."
       ]
     },
     {
       "version": "0.21.0",
+      "displayVersion": "0.21.0",
       "summary": [
         "Accueil compact, séance au premier plan, réglages profil et salle dans un menu dédié."
       ]
     },
     {
       "version": "0.20.4",
+      "displayVersion": "0.20.4",
       "summary": [
         "Menu déroulant natif pour ajouter les objectifs complémentaires un par un."
       ]
     },
     {
       "version": "0.20.3",
+      "displayVersion": "0.20.3",
       "summary": [
         "Cases à cocher pour les objectifs complémentaires sur iOS.",
         "16 catégories d’objectifs."
@@ -630,6 +732,7 @@
     },
     {
       "version": "0.20.2",
+      "displayVersion": "0.20.2",
       "summary": [
         "Choix d’objectifs élargis et gestion des priorités complémentaires."
       ],
@@ -637,6 +740,7 @@
     },
     {
       "version": "0.20.1",
+      "displayVersion": "0.20.1",
       "summary": [
         "Analyse expérimentale des objectifs avec WebLLM local et choix manuel de secours.",
         "Inventaire par club avec statuts réversibles.",
@@ -645,6 +749,7 @@
     },
     {
       "version": "0.20.0",
+      "displayVersion": "0.20.0",
       "summary": [
         "Prototype de profils indépendants, objectifs et plans adaptatifs ; état individuel du matériel par salle et exclusions réversibles."
       ],
@@ -652,160 +757,189 @@
     },
     {
       "version": "0.19.1",
+      "displayVersion": "0.19.1",
       "summary": [
         "Jour de la semaine et horaires de début et fin dans l’historique."
-      ]
+      ],
+      "date": "2026-12-05"
     },
     {
       "version": "0.19.0",
+      "displayVersion": "0.19.0",
       "summary": [
         "Historique des séances en liste, détail par exercice et séries validées."
-      ]
+      ],
+      "date": "2026-12-05"
     },
     {
       "version": "0.18.0",
+      "displayVersion": "0.18.0",
       "summary": [
         "Fiches techniques détaillées pour les 12 exercices, onglets installation, mouvement, erreurs et texte agrandi."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.17.0",
+      "displayVersion": "0.17.0",
       "summary": [
         "Trois actions distinctes : reporter, machine occupée, abandonner. Reprise des séries restantes et rappel échauffement après longue interruption."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.16.1",
+      "displayVersion": "0.16.1",
       "summary": [
         "Chronomètre centré et format MM:SS.",
         "Report et passage des exercices après des séries déjà réalisées, reprise des séries restantes."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.16.0",
+      "displayVersion": "0.16.0",
       "summary": [
         "Harmonisation des sous-pages, récupération, fin de séance, technique, réglages, alternatives, graphiques, photos et sauvegarde."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.15.0",
+      "displayVersion": "0.15.0",
       "summary": [
         "Visionneuse plein écran des machines.",
         "Harmonisation graphique globale sans changement de disposition des séances."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.14.0",
+      "displayVersion": "0.14.0",
       "summary": [
         "Historique santé en liste chronologique par indicateur, modification et suppression individuelle."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.13.0",
+      "displayVersion": "0.13.0",
       "summary": [
         "Tableau de bord santé en cartes compactes, couleurs et formes adoucies."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.12.0",
+      "displayVersion": "0.12.0",
       "summary": [
         "Accueil compact et mensurations sur lignes avec saisie à droite.",
         "Cartes santé colorées avec pictogrammes."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.11.1",
+      "displayVersion": "0.11.1",
       "summary": [
         "Saisie santé compacte, navigation et actions fixes.",
         "Correction des attributs de boutons."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.11.0",
+      "displayVersion": "0.11.0",
       "summary": [
         "Pagination des historiques et photos, sélection des graphiques."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.10.0",
+      "displayVersion": "0.10.0",
       "summary": [
         "Ajout des tours de taille, hanches/fesses, cuisse et mollet.",
         "Repères de mesure et formulaire en trois étapes.",
         "Conservation du tour de ventre historique."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
       "version": "0.9.0",
+      "displayVersion": "0.9",
       "summary": [
         "Historique daté des mesures de santé, modification et suppression.",
         "Courbes par indicateur et comparaison initiale/actuelle.",
         "Confirmation des doublons journaliers.",
         "Actions de sauvegarde et restauration renommées.",
         "Photos de référence des machines (sources externes, affichage à vérifier).",
-        "Version affichée et identifiée dans les métadonnées et les sauvegardes."
-      ]
-    }
-  ],
-  "archiveNote": "Les premières démos de Coach Pessac ont été nommées V1 à V9 dans les échanges du projet. La V9 a ensuite été renommée V0.9.0 : il ne s’agissait pas d’une V1 officielle. Les entrées reconstituées ne prouvent pas à elles seules la date de mise en ligne publique.",
-  "prototypes": [
-    {
-      "label": "V9",
-      "summary": [
-        "Onglet Santé réorganisé : mesures datées, édition et suppression, courbes, comparaison, photos de progression, alerte de doublon et sauvegarde/restauration.",
+        "Version affichée et identifiée dans les métadonnées et les sauvegardes.",
+        "Onglet Santé réorganisé en écrans séparés, avec photos de progression.",
         "La Démo V9 est ensuite renommée V0.9.0. C’est le début de la numérotation actuelle dans le dépôt."
-      ]
+      ],
+      "date": "2026-12-04"
     },
     {
-      "label": "V8",
+      "version": "0.8.0",
+      "displayVersion": "0.8",
       "summary": [
         "Premières photos de référence des machines dans les séances A et B, à la place des schémas ; agrandissement dans Technique.",
         "Les images sont alors chargées depuis des sites externes, pas encore disponibles hors connexion."
       ]
     },
     {
-      "label": "V7",
+      "version": "0.7.0",
+      "displayVersion": "0.7",
       "summary": [
         "Désactivation du zoom accidentel au double-tap et ajustement de la taille des champs pour Safari. Le pincement reste possible."
       ]
     },
     {
-      "label": "V6",
+      "version": "0.6.0",
+      "displayVersion": "0.6",
       "summary": [
         "Réglages numériques adaptés à chaque type de machine, avec boutons plus et moins, sauvegarde immédiate et note facultative.",
         "Conservation des réglages et des anciennes notes entre les séries et les séances."
       ]
     },
     {
-      "label": "V5",
+      "version": "0.5.0",
+      "displayVersion": "0.5",
       "summary": [
         "Le visuel de la machine passe au-dessus des explications dans Technique. Les réglages numériques dédiés ne sont encore qu’une proposition à ce stade."
       ]
     },
     {
-      "label": "V4",
+      "version": "0.4.0",
+      "displayVersion": "0.4",
       "summary": [
         "Démo HTML présentée pour tester les illustrations intégrées, les chronomètres, le report d’exercice et les durées de séance. L’aperçu HTML sur iPhone ne permettait pas de tester correctement l’application.",
         "Transition vers la Démo indépendante hébergée sur GitHub, installable sur iPhone ; l’interface de séance évolue avec des écrans séparés Technique, Réglages et Alternatives."
       ]
     },
     {
-      "label": "V3",
+      "version": "0.3.0",
+      "displayVersion": "0.3",
       "summary": [
         "Démo d’essai enrichie, avec historique séparé. Les visuels restent des schémas et des liens ; l’installation comme app et les photos intégrées restent à faire."
       ]
     },
     {
-      "label": "V2",
+      "version": "0.2.0",
+      "displayVersion": "0.2",
       "summary": [
         "Prototype HTML enrichi : navigation, guidage de séance, historique, graphiques et statistiques, mesures et sauvegardes JSON. Le fonctionnement complet sur iPhone n’est pas encore vérifié."
       ]
     },
     {
-      "label": "V1",
+      "version": "0.1.0",
+      "displayVersion": "0.1",
       "summary": [
         "Premier prototype HTML Coach Pessac : séance guidée, séries, répétitions, charges et chronomètres.",
         "Séparation d’une démo de test et de l’usage réel, avec historique indépendant et récupérations raccourcies dans la démo."
       ]
     }
-  ]
+  ],
+  "archiveNote": "Pour se repérer, les premières démos V1 à V9 sont présentées ici comme V0.1 à V0.9. V0.9 et V0.9.0 désignent la même étape. Il s’agit d’un classement rétrospectif, pas d’une modification des anciens fichiers ni d’une publication officielle."
 }

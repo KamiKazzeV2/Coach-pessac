@@ -1,15 +1,20 @@
 # STRIDE Démo — Notes de version
 
-Les premières démos de Coach Pessac ont été nommées V1 à V9 dans les échanges du projet. La V9 a ensuite été renommée V0.9.0 : il ne s’agissait pas d’une V1 officielle. Les entrées reconstituées ne prouvent pas à elles seules la date de mise en ligne publique.
+Pour se repérer, les premières démos V1 à V9 sont présentées ici comme V0.1 à V0.9. V0.9 et V0.9.0 désignent la même étape. Il s’agit d’un classement rétrospectif, pas d’une modification des anciens fichiers ni d’une publication officielle.
 
 Sources : [journal de la première Démo](https://github.com/KamiKazzeV2/Coach-pessac/blob/b6145048b51904b4c1290329088f0bedc52f883d/demo/CHANGELOG.md) et [journal de la Démo 2 avant consolidation](https://github.com/KamiKazzeV2/Coach-pessac/blob/b6145048b51904b4c1290329088f0bedc52f883d/demo2/CHANGELOG.md). Les entrées reconstituées sont liées aux commits correspondants.
+
+## V0.44.15
+- Historique unifié de V0.1 à V0.44.14, sans doublon pour V0.9 et V0.9.0.
+- Frise par chapitres, filtres par version ou mot-clé, ordre chronologique réversible et davantage de détails accessibles à la demande.
+- Accueil et bienvenue au nom de STRIDE ; devise « Un pas de plus, à chaque séance. » affichée dès le premier écran.
 
 ## V0.44.14
 - Ajout des premières démos Coach Pessac V1 à V9 dans À propos, avec le passage de V9 à V0.9.0.
 
 ## V0.44.13
 - Historique des versions accessible depuis À propos, avec les nouveautés de la version actuelle en premier.
-- Réunion des deux anciens journaux et ajout des entrées retrouvées dans GitHub. Les prototypes non numérotés restent signalés séparément.
+- Réunion des deux anciens journaux et ajout des entrées retrouvées dans GitHub. Les premiers prototypes étaient alors signalés séparément.
 
 ## V0.44.12
 - Nouvelle icône STRIDE Démo : les deux avatars manga recadrés et « DÉMO » sous STRIDE.
@@ -412,7 +417,7 @@ Sources : [journal de la première Démo](https://github.com/KamiKazzeV2/Coach-p
 - Repères de mesure et formulaire en trois étapes.
 - Conservation du tour de ventre historique.
 
-## V0.9.0 — 2026-12-04
+## V0.9 — 2026-12-04
 - Historique daté des mesures de santé, modification et suppression.
 - Courbes par indicateur et comparaison initiale/actuelle.
 - Confirmation des doublons journaliers.
@@ -422,38 +427,33 @@ Sources : [journal de la première Démo](https://github.com/KamiKazzeV2/Coach-p
 
 Convention : MAJEUR.MINEUR.CORRECTIF. Première version officielle : 1.0.0 après validation.
 
-## Premières démos (ancienne numérotation)
-
-Ces jalons sont documentés dans les échanges du projet. Les numéros V1 à V9 désignent les premières démos de Coach Pessac, pas des versions officielles de STRIDE.
-
-### Démo V9
-- Onglet Santé réorganisé : mesures datées, édition et suppression, courbes, comparaison, photos de progression, alerte de doublon et sauvegarde/restauration.
+- Onglet Santé réorganisé en écrans séparés, avec photos de progression.
 - La Démo V9 est ensuite renommée V0.9.0. C’est le début de la numérotation actuelle dans le dépôt.
 
-### Démo V8
+## V0.8
 - Premières photos de référence des machines dans les séances A et B, à la place des schémas ; agrandissement dans Technique.
 - Les images sont alors chargées depuis des sites externes, pas encore disponibles hors connexion.
 
-### Démo V7
+## V0.7
 - Désactivation du zoom accidentel au double-tap et ajustement de la taille des champs pour Safari. Le pincement reste possible.
 
-### Démo V6
+## V0.6
 - Réglages numériques adaptés à chaque type de machine, avec boutons plus et moins, sauvegarde immédiate et note facultative.
 - Conservation des réglages et des anciennes notes entre les séries et les séances.
 
-### Démo V5
+## V0.5
 - Le visuel de la machine passe au-dessus des explications dans Technique. Les réglages numériques dédiés ne sont encore qu’une proposition à ce stade.
 
-### Démo V4
+## V0.4
 - Démo HTML présentée pour tester les illustrations intégrées, les chronomètres, le report d’exercice et les durées de séance. L’aperçu HTML sur iPhone ne permettait pas de tester correctement l’application.
 - Transition vers la Démo indépendante hébergée sur GitHub, installable sur iPhone ; l’interface de séance évolue avec des écrans séparés Technique, Réglages et Alternatives.
 
-### Démo V3
+## V0.3
 - Démo d’essai enrichie, avec historique séparé. Les visuels restent des schémas et des liens ; l’installation comme app et les photos intégrées restent à faire.
 
-### Démo V2
+## V0.2
 - Prototype HTML enrichi : navigation, guidage de séance, historique, graphiques et statistiques, mesures et sauvegardes JSON. Le fonctionnement complet sur iPhone n’est pas encore vérifié.
 
-### Démo V1
+## V0.1
 - Premier prototype HTML Coach Pessac : séance guidée, séries, répétitions, charges et chronomètres.
 - Séparation d’une démo de test et de l’usage réel, avec historique indépendant et récupérations raccourcies dans la démo.

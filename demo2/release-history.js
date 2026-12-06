@@ -50,39 +50,7 @@
         const currentEntry = entries.find(entry => cleanVersion(entry.version) === current);
         if (!current || !currentEntry) throw new Error('Historique incomplet');
 
-        const details = [currentEntry, ...entries.filter(entry => cleanVersion(entry.version) !== current)]
-          .map((entry, index) => {
-            const heading = item('summary', 'V' + cleanVersion(entry.version) +
-              (index === 0 ? ' · Version actuelle' : ''));
-            const record = item('details');
-            record.open = index === 0;
-            record.append(heading);
-            if (typeof entry.status === 'string' && entry.status.trim()) record.append(item('p', entry.status));
-            const list = item('ul');
-            entry.summary.forEach(line => list.append(item('li', line)));
-            record.append(list);
-            return record;
-          });
-        const prototypes = Array.isArray(history?.prototypes) ? history.prototypes.filter(entry =>
-          typeof entry?.label === 'string' && /^V[1-9]$/.test(entry.label) &&
-          Array.isArray(entry.summary) && entry.summary.length &&
-          entry.summary.every(line => typeof line === 'string')) : [];
-        if (prototypes.length) {
-          const firstDemos = item('details');
-          firstDemos.append(item('summary', 'Premières démos · V1 à V9'));
-          firstDemos.append(item('p', 'Ancienne numérotation de Coach Pessac, avant la V0.9.0. Ce ne sont pas des versions officielles de STRIDE.'));
-          for (const entry of prototypes) {
-            firstDemos.append(item('h4', 'Démo ' + entry.label));
-            const list = item('ul');
-            entry.summary.forEach(line => list.append(item('li', line)));
-            firstDemos.append(list);
-          }
-          details.splice(1, 0, firstDemos);
-        }
-        if (typeof history.archiveNote === 'string' && history.archiveNote.trim()) {
-          details.push(item('p', history.archiveNote));
-        }
-        region.replaceChildren(...details);
+        renderTimeline(region, entries, currentEntry, history.archiveNote);
         loaded = true;
       } catch (_) {
         status.textContent = 'L’historique n’est pas disponible pour le moment.';
@@ -95,4 +63,85 @@
       }
     }
   };
+  const versionLabel = entry => 'V' + (cleanVersion(entry.displayVersion) || cleanVersion(entry.version));
+  const parts = entry => cleanVersion(entry.version).split('.').map(Number);
+  const byVersion = (a,b) => {
+    const x=parts(a), y=parts(b);
+    for(let i=0;i<3;i++){const d=(x[i]||0)-(y[i]||0);if(d)return d;}
+    return 0;
+  };
+  const fold = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  function chapter(entry) {
+    const minor=parts(entry)[1];
+    if(minor<10)return 'Les premières démos';
+    if(minor<35)return 'Coach Pessac prend forme';
+    if(minor<43)return 'STRIDE prend le relais';
+    return 'En route vers la V1';
+  }
+  function card(entry, open=false, current=false) {
+    const record=item('details');record.className='stride-history-card';record.open=open;
+    const heading=item('summary');
+    heading.append(item('b',versionLabel(entry)));
+    if (current) {
+      const badge=item('span','Actuelle');badge.className='stride-history-badge';heading.append(badge);
+      record.classList.add('stride-history-current');
+    } else if (typeof entry.date==='string' && /^\d{4}-\d{2}-\d{2}$/.test(entry.date)) {
+      const time=item('time',entry.date.split('-').reverse().join('/'));time.dateTime=entry.date;heading.append(time);
+    }
+    const list=item('ul');entry.summary.forEach(line=>list.append(item('li',line)));
+    record.append(heading,list);
+    if(typeof entry.status==='string'&&entry.status.trim()){
+      const status=item('small',entry.status);status.className='stride-history-source';record.append(status);
+    }
+    return record;
+  }
+  function renderTimeline(region, entries, current, archiveNote) {
+    const ascending=entries.slice().sort(byVersion), oldest=ascending[0];
+    const prior=ascending.filter(e=>e!==current);
+    const hero=item('header');hero.className='stride-history-hero';
+    const last=prior.at(-1) || current;
+    hero.append(item('h3','L’histoire de STRIDE'),item('p',versionLabel(oldest)+' → '+versionLabel(last)+' · '+prior.length+' jalons'));
+    const controls=item('div');controls.className='stride-history-controls';
+    const input=item('input');input.type='search';input.placeholder='Version, fonction…';
+    input.setAttribute('aria-label','Rechercher dans les versions');
+    const order=item('button','Plus récentes d’abord');order.type='button';
+    controls.append(input,order);
+    const result=item('p');result.className='stride-history-count';result.setAttribute('role','status');
+    const list=item('div');list.className='stride-history-list';
+    const more=item('button','Voir les versions suivantes');more.type='button';more.className='stride-history-more';
+    let chronological=true,limit=12;
+    const note=item('p',typeof archiveNote==='string'?archiveNote:'');note.className='stride-history-note';
+    region.replaceChildren(hero,card(current,true,true),controls,result,list,more,note);
+    const matches=(e,value)=>{
+      const candidate=value.replace(/^v(?=\d)/,'');
+      if(/^\d+\.\d+(?:\.\d+)?$/.test(candidate))
+        return candidate===cleanVersion(e.version)||candidate===cleanVersion(e.displayVersion);
+      const haystack=fold([versionLabel(e),e.version,e.status||'',...e.summary].join(' '));
+      return value.split(/\s+/).every(word=>haystack.includes(word));
+    };
+    function draw(){
+      const query=fold(input.value||'').trim();
+      const seq=(query?ascending:prior).filter(e=>!query||matches(e,query));
+      if(!chronological)seq.reverse();
+      list.replaceChildren();
+      let previous='';
+      for(const entry of seq.slice(0,limit)){
+        const key=chapter(entry);
+        if(key!==previous){
+          const h=item('h4',key);h.className='stride-history-chapter';
+          list.append(h);previous=key;
+        }
+        list.append(card(entry,query.length>0&&seq.length===1,entry===current));
+      }
+      result.textContent=seq.length===0?'Aucun résultat':seq.length+' version'+(seq.length>1?'s':'')+(query?' trouvée'+(seq.length>1?'s':''):' dans la frise');
+      more.hidden=limit>=seq.length;
+    }
+    input.addEventListener('input',()=>{limit=12;draw();});
+    order.addEventListener('click',()=>{
+      chronological=!chronological;limit=12;
+      order.textContent=chronological?'Plus récentes d’abord':'Plus anciennes d’abord';draw();
+    });
+    more.addEventListener('click',()=>{limit+=12;draw();});
+    draw();
+  }
 })();
