@@ -1,3 +1,6 @@
+## V0.44.10
+- Sélections de poids, résistances et dimensions : fond plein aux couleurs du profil, texte contrasté et coche visible. Correction de la priorité CSS des thèmes. Aucun changement de données.
+
 ## V0.44.9
 - Première sélection de Maison : ouverture de l’inventaire lors de la création du profil, de la confirmation ou du changement de lieu, sans étape pour les clubs.
 - Inventaire vide accepté, report possible sans bloquer la séance, modification ultérieure et inventaires existants conservés.
